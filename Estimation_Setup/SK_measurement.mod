@@ -1,0 +1,23 @@
+// =========================================================================
+// Measurement equations automatically generated from Calibrations.xlsx
+// Specification / Country: SK
+// Reference rate constants (applied in data pipeline): RATE_CONST_E_INOM = -0.01367347, RATE_CONST_E_INOMW = -0.01527945
+// =========================================================================
+
+[name = 'Measurement equation: Real consumption to GDP log ratio']
+E_LCY = E_LCSN - E_LPCP;
+
+[name = 'Measurement equation: Real government consumption to GDP log ratio']
+E_LGY = E_LGSN - E_LPDP;
+
+[name = 'Measurement equation: Log wage share']
+E_LWS = E_LL - E_LYWR;
+
+[name = 'Measurement equation: Observed national-accounts import price deflator (with energy weight WEMO)']
+O_LPMP = (1 - WEMO)*E_LPMP + WEMO*E_LPEMP;
+
+[name = 'Measurement equation: Observed national-accounts export price deflator (with energy weight WEXO)']
+O_LPXP = (1 - WEXO)*E_LPXP + WEXO*E_LPEMP;
+
+[name = 'Measurement equation: Observed HICP energy inflation (with trend drift DGPEN)']
+O_PHIEN = E_PHIEN + DGPEN;

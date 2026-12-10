@@ -1,0 +1,11 @@
+panel,variable,outcome,EU-27,PL,CZ,HU,SK,RO
+A_world_energy_price,E_PHIEN,Retail energy price,2.725554,1.225952,1.53085,2.39025,1.349341,1.492285
+A_world_energy_price,E_PHIC,Consumption deflator,0.433905,0.111651,0.435764,0.204049,0.345345,0.117983
+A_world_energy_price,E_PHI,GDP deflator,0.133361,-0.120903,0.1655,-0.278615,0.083234,-0.059597
+A_world_energy_price,E_GY,Real GDP,-0.118821,-0.08671,-0.13155,-0.068939,-0.437999,-0.03539
+A_world_energy_price,E_GC,Real private consumption,-0.232076,-0.127203,-0.209498,-0.508098,-0.345085,-0.144482
+A_world_energy_price,E_GI,Real private investment,-0.104161,-0.039995,-0.077795,-0.144543,-0.129592,-0.008302
+A_world_energy_price,E_TBYN,Trade balance / GDP (sum),-1.641957,-1.547908,-2.049838,-1.4657,-3.300069,-0.882549
+B_monetary_multiple,E_GY,Real GDP,0.676829,1.007997,0.7989,1.090241,,0.188438
+B_monetary_multiple,E_GC,Real private consumption,2.092306,1.66277,1.926038,9.749823,,0.59945
+B_monetary_multiple,E_GI,Real private investment,0.679936,0.502908,0.449685,1.722919,,0.027426

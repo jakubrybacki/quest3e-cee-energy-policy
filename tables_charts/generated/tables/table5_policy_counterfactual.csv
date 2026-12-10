@@ -1,0 +1,22 @@
+outcome_and_horizon,A,B,C,D
+"Retail energy tariff, Q1 (%)",0.621986,2.086754,2.68823,2.668061
+"Household energy use per unit of real GDP, Q1 (%)",-0.02109,-0.132196,-0.180942,-0.040801
+"Real consumption of LC households, Q1 (%)",-0.310568,-0.448728,-0.497752,0.532167
+"Real consumption of LC households, trough in Q1-Q4 (%)",-0.571295,-0.726475,-0.730462,-0.216869
+"Aggregate real private consumption, Q4 (%)",-0.243994,-0.310533,-0.314275,-0.20775
+"Real GDP, Q4 (%)",-0.210581,-0.248226,-0.248659,-0.232166
+"Consumption deflator inflation, Q1 (pp)",0.574442,1.095417,1.339328,1.489949
+"Consumption deflator inflation, Q5-Q8 average (pp)",0.013472,-0.042443,-0.048132,-0.065657
+"Retailer margin, sum over Q1-Q4 (pp of annual GDP)",-0.14494,-0.031548,-0.009642,-0.009765
+"LC consumption, trough in Q1-Q40 (%)",-0.5853,-0.726475,-0.730462,-0.515619
+Quarter of LC consumption trough,6.0,4.0,4.0,11.0
+"LC consumption, Q1-Q20 mean (%)",-0.502367,-0.567918,-0.572822,-0.348995
+"Aggregate consumption, Q1-Q20 mean (%)",-0.224281,-0.251209,-0.253396,-0.208506
+"Household energy use, Q1 (%)",-0.163014,-0.318241,-0.378552,-0.137836
+"Household energy use, Q1-Q20 mean (%)",-0.345482,-0.418743,-0.425698,-0.380651
+"Energy use per unit of GDP, Q1-Q20 mean (%)",-0.18014,-0.236779,-0.242609,-0.203949
+"Consumption price level, Q20 (%)",0.159261,0.217024,0.223727,0.260976
+"Retailer margin, sum over Q1-Q8 (pp of annual GDP)",-0.210837,-0.031873,-0.009512,-0.009639
+"Retailer margin, sum over Q1-Q40 (pp of annual GDP)",-0.223415,-0.030035,-0.009084,-0.009197
+"Voucher outlays, Q1-Q40 (% of annual GDP)",0.0,0.0,0.0,0.179945
+"Public debt, Q40 (pp of annual GDP)",0.061248,0.043189,0.042302,0.235548

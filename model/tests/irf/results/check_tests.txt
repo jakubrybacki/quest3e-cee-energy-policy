@@ -1,0 +1,27 @@
+test_accounting_residual (test_irf.IRFTests.test_accounting_residual) ... ok
+test_energy_price_process (test_irf.IRFTests.test_energy_price_process) ... ok
+test_finite_and_complete (test_irf.IRFTests.test_finite_and_complete) ... ok
+test_linear_identities (test_irf.IRFTests.test_linear_identities) ... ok
+test_sign_E_EPS_ETA_E_GY_4q (test_irf.IRFTests.test_sign_E_EPS_ETA_E_GY_4q) ... ok
+test_sign_E_EPS_ETA_E_PHIC_4q (test_irf.IRFTests.test_sign_E_EPS_ETA_E_PHIC_4q) ... ok
+test_sign_E_EPS_G_E_GG_1q (test_irf.IRFTests.test_sign_E_EPS_G_E_GG_1q) ... ok
+test_sign_E_EPS_G_E_GY_4q (test_irf.IRFTests.test_sign_E_EPS_G_E_GY_4q) ... ok
+test_sign_E_EPS_M_E_GI_4q (test_irf.IRFTests.test_sign_E_EPS_M_E_GI_4q) ... ok
+test_sign_E_EPS_M_E_GY_4q (test_irf.IRFTests.test_sign_E_EPS_M_E_GY_4q) ... ok
+test_sign_E_EPS_M_E_INOM_1q (test_irf.IRFTests.test_sign_E_EPS_M_E_INOM_1q) ... ok
+test_sign_E_EPS_M_E_PHIC_4q (test_irf.IRFTests.test_sign_E_EPS_M_E_PHIC_4q) ... ok
+test_sign_E_EPS_PEW_E_EMSN_1q (test_irf.IRFTests.test_sign_E_EPS_PEW_E_EMSN_1q) ... ok
+test_sign_E_EPS_PEW_E_GY_8q (test_irf.IRFTests.test_sign_E_EPS_PEW_E_GY_8q) ... ok
+test_sign_E_EPS_PEW_E_LPEMP_1q (test_irf.IRFTests.test_sign_E_EPS_PEW_E_LPEMP_1q) ... ok
+test_sign_E_EPS_PEW_E_LPEP_1q (test_irf.IRFTests.test_sign_E_EPS_PEW_E_LPEP_1q) ... ok
+test_sign_E_EPS_PEW_E_PHIC_4q (test_irf.IRFTests.test_sign_E_EPS_PEW_E_PHIC_4q) ... ok
+test_sign_E_EPS_PEW_E_PROFE_1q (test_irf.IRFTests.test_sign_E_EPS_PEW_E_PROFE_1q) ... ok
+test_sign_E_EPS_PEW_E_TBYN_1q (test_irf.IRFTests.test_sign_E_EPS_PEW_E_TBYN_1q) ... ok
+test_sign_E_EPS_RPREMK_E_GI_4q (test_irf.IRFTests.test_sign_E_EPS_RPREMK_E_GI_4q) ... ok
+test_sign_E_EPS_Y_E_GY_4q (test_irf.IRFTests.test_sign_E_EPS_Y_E_GY_4q) ... ok
+test_sign_E_EPS_Y_E_PHIC_4q (test_irf.IRFTests.test_sign_E_EPS_Y_E_PHIC_4q) ... ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 0.337s
+
+OK

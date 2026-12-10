@@ -1,0 +1,412 @@
+Parameter,Economy,Prior mean,Prior SD,Mode,Local SE
+$\alpha^{EN}$ --- Border commodity cost share,EU-27,0.2500,0.0400,0.2629,0.0181
+$\alpha^{EN}$ --- Border commodity cost share,PL,0.1269,0.0400,0.1438,0.0283
+$\alpha^{EN}$ --- Border commodity cost share,CZ,0.2000,0.0400,0.1412,0.0302
+$\alpha^{EN}$ --- Border commodity cost share,HU,0.2909,0.0400,0.2757,0.0298
+$\alpha^{EN}$ --- Border commodity cost share,SK,0.2349,0.0400,0.1374,0.1315
+$\alpha^{EN}$ --- Border commodity cost share,RO,0.1058,0.0400,0.1597,0.0000
+$\gamma_{PEN}$ --- Retail energy price adjustment cost,EU-27,4.0000,3.0000,0.8246,0.2078
+$\gamma_{PEN}$ --- Retail energy price adjustment cost,PL,4.0000,3.0000,0.9397,0.4037
+$\gamma_{PEN}$ --- Retail energy price adjustment cost,CZ,4.0000,3.0000,0.2188,1.4297
+$\gamma_{PEN}$ --- Retail energy price adjustment cost,HU,4.0000,3.0000,1.0976,0.3649
+$\gamma_{PEN}$ --- Retail energy price adjustment cost,SK,4.0000,3.0000,0.4158,2.8334
+$\gamma_{PEN}$ --- Retail energy price adjustment cost,RO,4.0000,3.0000,0.6517,0.0066
+"$\rho_{\eta,EN}$ --- Retail energy wedge persistence",EU-27,0.8500,0.0750,0.8559,0.0734
+"$\rho_{\eta,EN}$ --- Retail energy wedge persistence",PL,0.8500,0.0750,0.9719,0.0248
+"$\rho_{\eta,EN}$ --- Retail energy wedge persistence",CZ,0.8500,0.0750,0.9165,0.0483
+"$\rho_{\eta,EN}$ --- Retail energy wedge persistence",HU,0.8500,0.0750,0.8514,0.0600
+"$\rho_{\eta,EN}$ --- Retail energy wedge persistence",SK,0.8500,0.0750,0.8428,0.2806
+"$\rho_{\eta,EN}$ --- Retail energy wedge persistence",RO,0.8500,0.0750,0.7924,0.0020
+$\rho_{PC}$ --- Consumer-price wedge persistence,EU-27,0.8500,0.0750,0.9930,0.0034
+$\rho_{PC}$ --- Consumer-price wedge persistence,PL,0.8500,0.0750,0.9888,0.0053
+$\rho_{PC}$ --- Consumer-price wedge persistence,CZ,0.8500,0.0750,0.9278,0.1851
+$\rho_{PC}$ --- Consumer-price wedge persistence,HU,0.8500,0.0750,0.9920,0.0069
+$\rho_{PC}$ --- Consumer-price wedge persistence,SK,0.8500,0.0750,0.8924,0.1978
+$\rho_{PC}$ --- Consumer-price wedge persistence,RO,0.8500,0.0750,0.9773,0.0001
+$s_{LC}$ --- Liquidity-constrained household share,EU-27,0.5000,0.1000,0.4922,0.0567
+$s_{LC}$ --- Liquidity-constrained household share,PL,0.5000,0.1000,0.3646,0.0547
+$s_{LC}$ --- Liquidity-constrained household share,CZ,0.5000,0.1000,0.4056,0.2142
+$s_{LC}$ --- Liquidity-constrained household share,HU,0.5000,0.1000,0.4993,0.0353
+$s_{LC}$ --- Liquidity-constrained household share,SK,0.5000,0.1000,0.4429,0.0036
+$s_{LC}$ --- Liquidity-constrained household share,RO,0.5000,0.1000,0.5097,0.0000
+$h$ --- Consumption habit,EU-27,0.7000,0.0700,0.6025,0.0332
+$h$ --- Consumption habit,PL,0.7000,0.0700,0.5078,0.0384
+$h$ --- Consumption habit,CZ,0.7000,0.0700,0.6291,0.0315
+$h$ --- Consumption habit,HU,0.4500,0.1000,0.5257,0.0472
+$h$ --- Consumption habit,SK,0.4500,0.1000,0.4626,0.0003
+$h$ --- Consumption habit,RO,0.4500,0.1000,0.2037,0.0000
+$h_L$ --- Leisure habit,EU-27,0.7000,0.1000,0.8236,0.0690
+$h_L$ --- Leisure habit,PL,0.7000,0.1000,0.6085,0.0694
+$h_L$ --- Leisure habit,CZ,0.7000,0.1000,0.9057,0.3085
+$h_L$ --- Leisure habit,HU,0.7000,0.1000,0.6233,0.0805
+$h_L$ --- Leisure habit,SK,0.7000,0.1000,0.7868,0.0588
+$h_L$ --- Leisure habit,RO,0.7000,0.1000,0.9155,0.0000
+$\sigma_C$ --- Inverse intertemporal elasticity,EU-27,2.0000,1.0000,4.9363,0.6577
+$\sigma_C$ --- Inverse intertemporal elasticity,PL,2.0000,1.0000,5.0815,0.7191
+$\sigma_C$ --- Inverse intertemporal elasticity,CZ,2.0000,1.0000,3.8344,2.5124
+$\sigma_C$ --- Inverse intertemporal elasticity,HU,2.0000,1.0000,0.7287,0.0956
+$\sigma_C$ --- Inverse intertemporal elasticity,SK,2.0000,1.0000,3.5524,0.4361
+$\sigma_C$ --- Inverse intertemporal elasticity,RO,2.0000,1.0000,3.1669,0.0000
+$\kappa$ --- Labor supply curvature,EU-27,1.2500,0.5000,0.7599,0.1778
+$\kappa$ --- Labor supply curvature,PL,1.2500,0.5000,2.3052,0.3157
+$\kappa$ --- Labor supply curvature,CZ,1.2500,0.5000,1.1146,0.5649
+$\kappa$ --- Labor supply curvature,HU,1.2500,0.5000,0.4154,0.1098
+$\kappa$ --- Labor supply curvature,SK,1.2500,0.5000,0.3947,0.0401
+$\kappa$ --- Labor supply curvature,RO,1.2500,0.5000,0.6136,0.0000
+"$\gamma_{u,2}$ --- Quadratic utilization cost",EU-27,0.0500,0.0240,0.0083,0.0056
+"$\gamma_{u,2}$ --- Quadratic utilization cost",PL,0.0500,0.0240,0.0527,0.0180
+"$\gamma_{u,2}$ --- Quadratic utilization cost",CZ,0.0500,0.0240,0.0077,0.0257
+"$\gamma_{u,2}$ --- Quadratic utilization cost",HU,0.0500,0.0240,0.0913,0.0152
+"$\gamma_{u,2}$ --- Quadratic utilization cost",SK,0.0500,0.0240,0.0014,0.0179
+$\gamma_I$ --- Adjustment cost of investment relative to capital,EU-27,30.0000,20.0000,66.7544,10.4139
+$\gamma_I$ --- Adjustment cost of investment relative to capital,PL,30.0000,20.0000,47.0491,8.8608
+$\gamma_I$ --- Adjustment cost of investment relative to capital,CZ,30.0000,20.0000,33.2328,7.1837
+$\gamma_I$ --- Adjustment cost of investment relative to capital,HU,30.0000,20.0000,24.7194,4.0937
+$\gamma_I$ --- Adjustment cost of investment relative to capital,SK,30.0000,20.0000,35.5471,13.0153
+$\gamma_I$ --- Adjustment cost of investment relative to capital,RO,30.0000,20.0000,33.8553,0.0000
+$\gamma_{\Delta I}$ --- Investment growth adjustment cost,EU-27,15.0000,10.0000,0.2219,0.2209
+$\gamma_{\Delta I}$ --- Investment growth adjustment cost,PL,15.0000,10.0000,0.7137,0.3165
+$\gamma_{\Delta I}$ --- Investment growth adjustment cost,CZ,15.0000,10.0000,0.0260,1.0439
+$\gamma_{\Delta I}$ --- Investment growth adjustment cost,HU,15.0000,10.0000,0.1314,0.1033
+$\gamma_{\Delta I}$ --- Investment growth adjustment cost,SK,15.0000,10.0000,0.0317,0.0612
+$\gamma_{\Delta I}$ --- Investment growth adjustment cost,RO,15.0000,10.0000,0.1757,0.0001
+$\gamma_L$ --- Labor adjustment cost,EU-27,30.0000,20.0000,31.7313,4.2498
+$\gamma_L$ --- Labor adjustment cost,PL,30.0000,20.0000,33.7164,6.1949
+$\gamma_L$ --- Labor adjustment cost,CZ,30.0000,20.0000,33.8629,5.3883
+$\gamma_L$ --- Labor adjustment cost,HU,30.0000,20.0000,41.8808,6.6837
+$\gamma_L$ --- Labor adjustment cost,SK,30.0000,20.0000,63.9854,53.9102
+$\gamma_L$ --- Labor adjustment cost,RO,30.0000,20.0000,6.8380,0.0014
+$\gamma_P$ --- Domestic price adjustment cost,EU-27,30.0000,20.0000,47.8635,8.4775
+$\gamma_P$ --- Domestic price adjustment cost,PL,30.0000,20.0000,12.5132,3.1677
+$\gamma_P$ --- Domestic price adjustment cost,CZ,30.0000,20.0000,32.6685,26.4624
+$\gamma_P$ --- Domestic price adjustment cost,HU,30.0000,20.0000,0.7215,0.3381
+$\gamma_P$ --- Domestic price adjustment cost,SK,30.0000,20.0000,46.3615,37.5492
+$\gamma_P$ --- Domestic price adjustment cost,RO,30.0000,20.0000,14.6897,0.0000
+$\gamma_W$ --- Wage adjustment cost,EU-27,2.0000,1.5000,2.4118,0.6558
+$\gamma_W$ --- Wage adjustment cost,PL,2.0000,1.5000,0.2532,0.1877
+$\gamma_W$ --- Wage adjustment cost,CZ,2.0000,1.5000,1.7950,1.4526
+$\gamma_W$ --- Wage adjustment cost,HU,2.0000,1.5000,1.1432,0.3934
+$\gamma_W$ --- Wage adjustment cost,SK,2.0000,1.5000,2.0917,1.9861
+$\gamma_W$ --- Wage adjustment cost,RO,2.0000,1.5000,1.5566,0.0000
+$s_f^P$ --- Forward-looking price share,EU-27,0.5000,0.2000,0.9170,0.0944
+$s_f^P$ --- Forward-looking price share,PL,0.5000,0.2000,0.9178,0.1012
+$s_f^P$ --- Forward-looking price share,CZ,0.5000,0.2000,0.9386,0.2586
+$s_f^P$ --- Forward-looking price share,HU,0.5000,0.2000,0.7744,0.1715
+$s_f^P$ --- Forward-looking price share,SK,0.5000,0.2000,0.9051,0.1057
+$s_f^P$ --- Forward-looking price share,RO,0.5000,0.2000,0.9635,0.0000
+$s_f^W$ --- Forward-looking wage share,EU-27,0.5000,0.2000,0.9303,0.0839
+$s_f^W$ --- Forward-looking wage share,PL,0.5000,0.2000,0.3123,0.1923
+$s_f^W$ --- Forward-looking wage share,CZ,0.5000,0.2000,0.9234,0.0961
+$s_f^W$ --- Forward-looking wage share,HU,0.5000,0.2000,0.8040,0.1327
+$s_f^W$ --- Forward-looking wage share,SK,0.5000,0.2000,0.8367,0.3884
+$s_f^W$ --- Forward-looking wage share,RO,0.5000,0.2000,0.8930,0.0000
+$\theta_W$ --- Real wage persistence,EU-27,0.5000,0.1000,0.6333,0.0577
+$\theta_W$ --- Real wage persistence,PL,0.5000,0.1000,0.2917,0.0617
+$\theta_W$ --- Real wage persistence,CZ,0.5000,0.1000,0.5462,0.0611
+$\theta_W$ --- Real wage persistence,HU,0.5000,0.1000,0.4327,0.0616
+$\theta_W$ --- Real wage persistence,SK,0.5000,0.1000,0.6129,0.0605
+$\theta_W$ --- Real wage persistence,RO,0.5000,0.1000,0.3024,0.0000
+$s_H$ --- Home bias in non-energy absorption,EU-27,0.8000,0.0800,0.8329,0.0213
+$s_H$ --- Home bias in non-energy absorption,PL,0.8000,0.0800,0.7817,0.0255
+$s_H$ --- Home bias in non-energy absorption,CZ,0.5000,0.1000,0.6824,0.0495
+$s_H$ --- Home bias in non-energy absorption,HU,0.4800,0.1000,0.7087,0.0281
+$s_H$ --- Home bias in non-energy absorption,SK,0.4200,0.1000,0.8089,0.0408
+$s_H$ --- Home bias in non-energy absorption,RO,0.8000,0.0800,0.6306,0.0001
+$\sigma_X$ --- Export price elasticity,EU-27,1.2500,0.5000,1.6041,0.2318
+$\sigma_X$ --- Export price elasticity,PL,1.2500,0.5000,1.0845,0.1946
+$\sigma_X$ --- Export price elasticity,CZ,1.2500,0.5000,2.1171,0.3353
+$\sigma_X$ --- Export price elasticity,HU,1.2500,0.5000,4.5865,0.3916
+$\sigma_X$ --- Export price elasticity,RO,1.2500,0.5000,1.5801,0.0001
+$\sigma_M$ --- Import price elasticity,EU-27,1.2500,0.5000,3.1229,0.3714
+$\sigma_M$ --- Import price elasticity,PL,1.2500,0.5000,2.3692,0.2312
+$\sigma_M$ --- Import price elasticity,CZ,1.2500,0.5000,3.4094,0.3694
+$\sigma_M$ --- Import price elasticity,HU,1.2500,0.5000,4.6325,0.3786
+$\sigma_M$ --- Import price elasticity,SK,1.2500,0.5000,3.0087,0.5645
+$\sigma_M$ --- Import price elasticity,RO,1.2500,0.5000,3.0622,0.0000
+$\gamma_{PM}$ --- Import price adjustment cost,EU-27,30.0000,20.0000,1.0861,0.3183
+$\gamma_{PM}$ --- Import price adjustment cost,PL,30.0000,20.0000,0.0323,0.0551
+$\gamma_{PM}$ --- Import price adjustment cost,CZ,30.0000,20.0000,0.2013,0.1724
+$\gamma_{PM}$ --- Import price adjustment cost,HU,30.0000,20.0000,0.1242,0.0542
+$\gamma_{PM}$ --- Import price adjustment cost,SK,30.0000,20.0000,0.2132,9.1718
+$\gamma_{PM}$ --- Import price adjustment cost,RO,30.0000,20.0000,0.0998,0.0000
+$\gamma_{PX}$ --- Export price adjustment cost,EU-27,30.0000,20.0000,4.0469,0.9648
+$\gamma_{PX}$ --- Export price adjustment cost,PL,30.0000,20.0000,0.0252,0.0547
+$\gamma_{PX}$ --- Export price adjustment cost,CZ,30.0000,20.0000,0.0442,0.0595
+$\gamma_{PX}$ --- Export price adjustment cost,HU,30.0000,20.0000,0.0398,0.0361
+$\gamma_{PX}$ --- Export price adjustment cost,SK,30.0000,20.0000,0.1592,0.2286
+$\gamma_{PX}$ --- Export price adjustment cost,RO,30.0000,20.0000,0.1830,0.0000
+$s_f^{PM}$ --- Forward-looking import price share,EU-27,0.5000,0.2000,0.8369,0.1185
+$s_f^{PM}$ --- Forward-looking import price share,PL,0.5000,0.2000,0.4730,0.2305
+$s_f^{PM}$ --- Forward-looking import price share,CZ,0.5000,0.2000,0.6362,0.6366
+$s_f^{PM}$ --- Forward-looking import price share,HU,0.5000,0.2000,0.4367,0.1982
+$s_f^{PM}$ --- Forward-looking import price share,SK,0.5000,0.2000,0.5019,1.0910
+$s_f^{PM}$ --- Forward-looking import price share,RO,0.5000,0.2000,0.5905,0.0000
+$s_f^{PX}$ --- Forward-looking export price share,EU-27,0.5000,0.2000,0.8730,0.0880
+$s_f^{PX}$ --- Forward-looking export price share,PL,0.5000,0.2000,0.5852,0.2291
+$s_f^{PX}$ --- Forward-looking export price share,CZ,0.5000,0.2000,0.5916,0.2255
+$s_f^{PX}$ --- Forward-looking export price share,HU,0.5000,0.2000,0.4043,0.2218
+$s_f^{PX}$ --- Forward-looking export price share,SK,0.5000,0.2000,0.6766,0.8168
+$s_f^{PX}$ --- Forward-looking export price share,RO,0.5000,0.2000,0.7603,0.0027
+"$\rho_{PC,PM}$ --- Import demand lag",EU-27,0.5000,0.2000,0.0534,0.0735
+"$\rho_{PC,PM}$ --- Import demand lag",PL,0.5000,0.2000,0.1965,0.0456
+"$\rho_{PC,PM}$ --- Import demand lag",CZ,0.5000,0.2000,0.3586,0.0584
+"$\rho_{PC,PM}$ --- Import demand lag",HU,0.5000,0.2000,0.1198,0.0444
+"$\rho_{PC,PM}$ --- Import demand lag",SK,0.5000,0.2000,0.0910,0.0849
+"$\rho_{PC,PM}$ --- Import demand lag",RO,0.5000,0.2000,0.2803,0.0004
+"$\rho_{PW,PX}$ --- Export demand lag",EU-27,0.5000,0.2000,0.1844,0.1012
+"$\rho_{PW,PX}$ --- Export demand lag",PL,0.5000,0.2000,0.4277,0.0697
+"$\rho_{PW,PX}$ --- Export demand lag",CZ,0.5000,0.2000,0.3689,0.4161
+"$\rho_{PW,PX}$ --- Export demand lag",HU,0.5000,0.2000,0.0582,0.0399
+"$\rho_{PW,PX}$ --- Export demand lag",RO,0.5000,0.2000,0.2881,0.0003
+$\phi_{NFA}$ --- External premium response to net foreign assets,EU-27,0.0200,0.0080,0.0039,0.0018
+$\phi_{NFA}$ --- External premium response to net foreign assets,PL,0.0200,0.0080,0.0001,0.0002
+$\phi_{NFA}$ --- External premium response to net foreign assets,CZ,0.0200,0.0080,0.0016,0.0127
+$\phi_{NFA}$ --- External premium response to net foreign assets,HU,0.0200,0.0080,0.0078,0.0027
+$\phi_{NFA}$ --- External premium response to net foreign assets,SK,0.0200,0.0080,0.0011,0.0012
+$\phi_{NFA}$ --- External premium response to net foreign assets,RO,0.0200,0.0080,0.0015,0.0000
+$rp_K$ --- Equity risk premium,EU-27,0.0200,0.0080,0.0321,0.0049
+$rp_K$ --- Equity risk premium,PL,0.0200,0.0080,0.0284,0.0060
+$rp_K$ --- Equity risk premium,CZ,0.0200,0.0080,0.0364,0.0041
+$rp_K$ --- Equity risk premium,HU,0.0200,0.0080,0.0180,0.0038
+$rp_K$ --- Equity risk premium,SK,0.0200,0.0080,0.0355,0.0059
+$rp_K$ --- Equity risk premium,RO,0.0200,0.0080,0.0250,0.0000
+$\tau_{\Delta Y}^{G}$ --- Public consumption response to output gap change,EU-27,0.0000,0.6000,-0.0961,0.0680
+$\tau_{\Delta Y}^{G}$ --- Public consumption response to output gap change,PL,0.0000,0.6000,0.0459,0.1647
+$\tau_{\Delta Y}^{G}$ --- Public consumption response to output gap change,CZ,0.0000,0.6000,-0.8184,0.2509
+$\tau_{\Delta Y}^{G}$ --- Public consumption response to output gap change,HU,0.0000,0.6000,-0.3744,0.4458
+$\tau_{\Delta Y}^{G}$ --- Public consumption response to output gap change,SK,0.0000,0.6000,-0.0347,0.0368
+$\tau_{\Delta Y}^{G}$ --- Public consumption response to output gap change,RO,0.0000,0.6000,-1.1043,0.0000
+$\tau_{lag}^{G}$ --- Public consumption smoothing,EU-27,0.0000,0.4000,-0.3108,0.0945
+$\tau_{lag}^{G}$ --- Public consumption smoothing,PL,0.0000,0.4000,-0.4382,0.1223
+$\tau_{lag}^{G}$ --- Public consumption smoothing,CZ,0.0000,0.4000,-0.5938,0.8406
+$\tau_{lag}^{G}$ --- Public consumption smoothing,HU,0.0000,0.4000,-0.3922,0.1570
+$\tau_{lag}^{G}$ --- Public consumption smoothing,SK,0.0000,0.4000,-0.0057,0.1526
+$\tau_{lag}^{G}$ --- Public consumption smoothing,RO,0.0000,0.4000,-0.4082,0.0000
+$\tau_{adj}^{G}$ --- Public consumption error correction,EU-27,-0.5000,0.2000,-0.0908,0.0294
+$\tau_{adj}^{G}$ --- Public consumption error correction,PL,-0.5000,0.2000,-0.1199,0.0547
+$\tau_{adj}^{G}$ --- Public consumption error correction,CZ,-0.5000,0.2000,-0.0129,0.0091
+$\tau_{adj}^{G}$ --- Public consumption error correction,HU,-0.5000,0.2000,-0.0554,0.0351
+$\tau_{adj}^{G}$ --- Public consumption error correction,SK,-0.5000,0.2000,-0.0495,0.1546
+$\tau_{adj}^{G}$ --- Public consumption error correction,RO,-0.5000,0.2000,-0.0505,0.0000
+$\tau_{\Delta Y}^{IG}$ --- Public investment response to output gap change,EU-27,0.0000,0.6000,-0.1111,0.2661
+$\tau_{\Delta Y}^{IG}$ --- Public investment response to output gap change,PL,0.0000,0.6000,0.0491,0.6067
+$\tau_{\Delta Y}^{IG}$ --- Public investment response to output gap change,CZ,0.0000,0.6000,-1.0008,0.5728
+$\tau_{\Delta Y}^{IG}$ --- Public investment response to output gap change,HU,0.0000,0.6000,-0.1452,0.6868
+$\tau_{\Delta Y}^{IG}$ --- Public investment response to output gap change,SK,0.0000,0.6000,0.7495,1.6491
+$\tau_{\Delta Y}^{IG}$ --- Public investment response to output gap change,RO,0.0000,0.6000,-0.7844,0.0000
+$\tau_{lag}^{IG}$ --- Public investment smoothing,EU-27,0.5000,0.2000,0.0346,0.0604
+$\tau_{lag}^{IG}$ --- Public investment smoothing,PL,0.5000,0.2000,0.0399,0.0635
+$\tau_{lag}^{IG}$ --- Public investment smoothing,CZ,0.5000,0.2000,0.0308,0.3251
+$\tau_{lag}^{IG}$ --- Public investment smoothing,HU,0.5000,0.2000,0.0590,0.0780
+$\tau_{lag}^{IG}$ --- Public investment smoothing,SK,0.5000,0.2000,0.0391,0.2553
+$\tau_{lag}^{IG}$ --- Public investment smoothing,RO,0.5000,0.2000,0.0292,0.0000
+$\tau_{adj}^{IG}$ --- Public investment error correction,EU-27,-0.5000,0.2000,-0.9253,0.1001
+$\tau_{adj}^{IG}$ --- Public investment error correction,PL,-0.5000,0.2000,-0.9409,0.0916
+$\tau_{adj}^{IG}$ --- Public investment error correction,CZ,-0.5000,0.2000,-0.9510,0.1433
+$\tau_{adj}^{IG}$ --- Public investment error correction,HU,-0.5000,0.2000,-0.9325,0.0964
+$\tau_{adj}^{IG}$ --- Public investment error correction,SK,-0.5000,0.2000,-0.9450,0.0895
+$\tau_{adj}^{IG}$ --- Public investment error correction,RO,-0.5000,0.2000,-0.9525,0.0000
+$\tau_{L}^{TR}$ --- Transfer response to employment gap,EU-27,0.0000,0.6000,1.2320,0.1121
+$\tau_{L}^{TR}$ --- Transfer response to employment gap,PL,0.0000,0.6000,0.3227,0.2574
+$\tau_{L}^{TR}$ --- Transfer response to employment gap,CZ,0.0000,0.6000,0.6067,0.2650
+$\tau_{L}^{TR}$ --- Transfer response to employment gap,HU,0.0000,0.6000,1.3433,0.1177
+$\tau_{L}^{TR}$ --- Transfer response to employment gap,SK,0.0000,0.6000,1.3728,0.0085
+$\tau_{L}^{TR}$ --- Transfer response to employment gap,RO,0.0000,0.6000,0.5378,0.0000
+$\rho_i$ --- Interest-rate smoothing,EU-27,0.8500,0.0750,0.9606,0.0074
+$\rho_i$ --- Interest-rate smoothing,PL,0.8500,0.0750,0.9411,0.0083
+$\rho_i$ --- Interest-rate smoothing,CZ,0.8500,0.0750,0.9319,0.0094
+$\rho_i$ --- Interest-rate smoothing,HU,0.8500,0.0750,0.8414,0.0194
+$\rho_i$ --- Interest-rate smoothing,RO,0.8500,0.0750,0.9502,0.0017
+$\tau_\pi$ --- Policy rate response to inflation,EU-27,2.0000,0.4000,2.5155,0.2711
+$\tau_\pi$ --- Policy rate response to inflation,PL,2.0000,0.4000,2.6878,0.2385
+$\tau_\pi$ --- Policy rate response to inflation,CZ,2.0000,0.4000,1.7434,0.6274
+$\tau_\pi$ --- Policy rate response to inflation,HU,2.0000,0.4000,2.0634,0.1995
+$\tau_\pi$ --- Policy rate response to inflation,RO,2.0000,0.4000,2.4015,0.0001
+$\tau_Y$ --- Policy rate response to output gap,EU-27,0.3000,0.2000,0.3433,0.1184
+$\tau_Y$ --- Policy rate response to output gap,PL,0.3000,0.2000,0.1637,0.0864
+$\tau_Y$ --- Policy rate response to output gap,CZ,0.3000,0.2000,0.4791,0.0904
+$\tau_Y$ --- Policy rate response to output gap,HU,0.3000,0.2000,0.4096,0.1140
+$\tau_Y$ --- Policy rate response to output gap,RO,0.3000,0.2000,0.6033,0.0008
+$\tau_{\Delta Y}$ --- Policy rate response to output gap change,EU-27,0.3000,0.2000,0.1263,0.0236
+$\tau_{\Delta Y}$ --- Policy rate response to output gap change,PL,0.3000,0.2000,0.0415,0.0190
+$\tau_{\Delta Y}$ --- Policy rate response to output gap change,CZ,0.3000,0.2000,0.0440,0.1283
+$\tau_{\Delta Y}$ --- Policy rate response to output gap change,HU,0.3000,0.2000,0.2905,0.0718
+$\tau_{\Delta Y}$ --- Policy rate response to output gap change,RO,0.3000,0.2000,0.1072,0.0000
+$\rho_C$ --- Consumption preferences,EU-27,0.8500,0.0750,0.9541,0.0177
+$\rho_C$ --- Consumption preferences,PL,0.8500,0.0750,0.8616,0.0471
+$\rho_C$ --- Consumption preferences,CZ,0.8500,0.0750,0.9338,0.0398
+$\rho_C$ --- Consumption preferences,HU,0.8500,0.0750,0.9013,0.0229
+$\rho_C$ --- Consumption preferences,SK,0.8500,0.0750,0.8694,0.0463
+$\rho_C$ --- Consumption preferences,RO,0.8500,0.0750,0.8413,0.0000
+$\rho_\eta$ --- Domestic price markup,EU-27,0.5000,0.2000,0.3118,0.1121
+$\rho_\eta$ --- Domestic price markup,PL,0.5000,0.2000,0.0713,0.1020
+$\rho_\eta$ --- Domestic price markup,CZ,0.5000,0.2000,0.0973,0.3813
+$\rho_\eta$ --- Domestic price markup,HU,0.5000,0.2000,0.4352,0.2242
+$\rho_\eta$ --- Domestic price markup,SK,0.5000,0.2000,0.2130,0.4101
+$\rho_\eta$ --- Domestic price markup,RO,0.5000,0.2000,0.0612,0.0000
+"$\rho_{\eta,M}$ --- Import price markup",EU-27,0.8500,0.0750,0.9807,0.0093
+"$\rho_{\eta,M}$ --- Import price markup",PL,0.8500,0.0750,0.9147,0.0270
+"$\rho_{\eta,M}$ --- Import price markup",CZ,0.8500,0.0750,0.8408,0.0536
+"$\rho_{\eta,M}$ --- Import price markup",HU,0.8500,0.0750,0.9021,0.0198
+"$\rho_{\eta,M}$ --- Import price markup",SK,0.8500,0.0750,0.7659,0.3621
+"$\rho_{\eta,M}$ --- Import price markup",RO,0.8500,0.0750,0.8420,0.0001
+"$\rho_{\eta,X}$ --- Export price markup",EU-27,0.8500,0.0750,0.9893,0.0116
+"$\rho_{\eta,X}$ --- Export price markup",PL,0.8500,0.0750,0.9568,0.0200
+"$\rho_{\eta,X}$ --- Export price markup",CZ,0.8500,0.0750,0.9613,0.0997
+"$\rho_{\eta,X}$ --- Export price markup",HU,0.8500,0.0750,0.9740,0.0084
+"$\rho_{\eta,X}$ --- Export price markup",SK,0.8500,0.0750,0.7842,0.2394
+"$\rho_{\eta,X}$ --- Export price markup",RO,0.8500,0.0750,0.8313,0.0000
+$\rho_G$ --- Government consumption,EU-27,0.5000,0.2000,0.5931,0.0887
+$\rho_G$ --- Government consumption,PL,0.5000,0.2000,0.3893,0.1267
+$\rho_G$ --- Government consumption,CZ,0.5000,0.2000,0.4351,0.5126
+$\rho_G$ --- Government consumption,HU,0.5000,0.2000,0.2064,0.1286
+$\rho_G$ --- Government consumption,SK,0.5000,0.2000,0.6863,0.6237
+$\rho_G$ --- Government consumption,RO,0.5000,0.2000,0.1178,0.0004
+$\rho_{IG}$ --- Government investment,EU-27,0.8500,0.0750,0.9689,0.0266
+$\rho_{IG}$ --- Government investment,PL,0.8500,0.0750,0.8291,0.0578
+$\rho_{IG}$ --- Government investment,CZ,0.8500,0.0750,0.6401,0.2752
+$\rho_{IG}$ --- Government investment,HU,0.8500,0.0750,0.7447,0.0706
+$\rho_{IG}$ --- Government investment,SK,0.8500,0.0750,0.6639,0.2076
+$\rho_{IG}$ --- Government investment,RO,0.8500,0.0750,0.7760,0.0000
+$\rho_{TR}$ --- Transfers,EU-27,0.8500,0.0750,0.9543,0.0237
+$\rho_{TR}$ --- Transfers,PL,0.8500,0.0750,0.7720,0.0669
+$\rho_{TR}$ --- Transfers,CZ,0.8500,0.0750,0.8827,0.0421
+$\rho_{TR}$ --- Transfers,HU,0.8500,0.0750,0.7009,0.0677
+$\rho_{TR}$ --- Transfers,SK,0.8500,0.0750,0.9013,0.1379
+$\rho_{TR}$ --- Transfers,RO,0.8500,0.0750,0.7722,0.0001
+$\rho_L$ --- Labor supply,EU-27,0.8500,0.0750,0.8749,0.0367
+$\rho_L$ --- Labor supply,PL,0.8500,0.0750,0.9986,0.0012
+$\rho_L$ --- Labor supply,CZ,0.8500,0.0750,0.6409,0.0577
+$\rho_L$ --- Labor supply,HU,0.8500,0.0750,0.3327,0.0652
+$\rho_L$ --- Labor supply,SK,0.8500,0.0750,0.6084,0.1901
+$\rho_L$ --- Labor supply,RO,0.8500,0.0750,0.6001,0.0508
+"$\rho_{rp,E}$ --- Exchange-rate risk premium",EU-27,0.8500,0.0750,0.8636,0.0259
+"$\rho_{rp,E}$ --- Exchange-rate risk premium",PL,0.8500,0.0750,0.9419,0.0118
+"$\rho_{rp,E}$ --- Exchange-rate risk premium",CZ,0.8500,0.0750,0.9492,0.0162
+"$\rho_{rp,E}$ --- Exchange-rate risk premium",HU,0.8500,0.0750,0.9531,0.0207
+"$\rho_{rp,E}$ --- Exchange-rate risk premium",SK,0.8500,0.0750,0.4703,0.0741
+"$\rho_{rp,E}$ --- Exchange-rate risk premium",RO,0.8500,0.0750,0.9364,0.0005
+"$\rho_{rp,K}$ --- Investment risk premium",EU-27,0.8500,0.0750,0.9843,0.0073
+"$\rho_{rp,K}$ --- Investment risk premium",PL,0.8500,0.0750,0.9048,0.0228
+"$\rho_{rp,K}$ --- Investment risk premium",CZ,0.8500,0.0750,0.9922,0.0126
+"$\rho_{rp,K}$ --- Investment risk premium",HU,0.8500,0.0750,0.9078,0.0182
+"$\rho_{rp,K}$ --- Investment risk premium",SK,0.8500,0.0750,0.9126,0.0913
+"$\rho_{rp,K}$ --- Investment risk premium",RO,0.8500,0.0750,0.8772,0.0003
+$\rho_{\bar L}$ --- Trend employment smoothing,EU-27,0.9500,0.0200,0.9646,0.0145
+$\rho_{\bar L}$ --- Trend employment smoothing,PL,0.9500,0.0200,0.9417,0.0167
+$\rho_{\bar L}$ --- Trend employment smoothing,CZ,0.9500,0.0200,0.9836,0.0054
+$\rho_{\bar L}$ --- Trend employment smoothing,HU,0.9500,0.0200,0.9020,0.0180
+$\rho_{\bar L}$ --- Trend employment smoothing,SK,0.9500,0.0200,0.9562,0.0201
+$\rho_{\bar L}$ --- Trend employment smoothing,RO,0.9500,0.0200,0.9647,0.0000
+$\rho_{\bar u}$ --- Trend utilization smoothing,EU-27,0.9500,0.0200,0.9576,0.0149
+$\rho_{\bar u}$ --- Trend utilization smoothing,PL,0.9500,0.0200,0.9586,0.0178
+$\rho_{\bar u}$ --- Trend utilization smoothing,CZ,0.9500,0.0200,0.9008,0.0128
+$\rho_{\bar u}$ --- Trend utilization smoothing,HU,0.9500,0.0200,0.9838,0.0117
+$\rho_{\bar u}$ --- Trend utilization smoothing,SK,0.9500,0.0200,0.9536,0.0253
+$\rho_{\bar u}$ --- Trend utilization smoothing,RO,0.9500,0.0200,0.9580,0.0000
+"$\sigma_{\eta,EN}$ --- Retail energy wedge",EU-27,0.0200,0.0150,0.0212,0.0023
+"$\sigma_{\eta,EN}$ --- Retail energy wedge",PL,0.0200,0.0150,0.0243,0.0033
+"$\sigma_{\eta,EN}$ --- Retail energy wedge",CZ,0.0200,0.0150,0.0399,0.0064
+"$\sigma_{\eta,EN}$ --- Retail energy wedge",HU,0.0200,0.0150,0.0487,0.0063
+"$\sigma_{\eta,EN}$ --- Retail energy wedge",SK,0.0200,0.0150,0.0231,0.0043
+"$\sigma_{\eta,EN}$ --- Retail energy wedge",RO,0.0200,0.0150,0.0433,0.0228
+$\sigma_{PC}$ --- Consumer-price wedge,EU-27,0.0025,0.0015,0.0023,0.0002
+$\sigma_{PC}$ --- Consumer-price wedge,PL,0.0025,0.0015,0.0097,0.0007
+$\sigma_{PC}$ --- Consumer-price wedge,CZ,0.0025,0.0015,0.0072,0.0006
+$\sigma_{PC}$ --- Consumer-price wedge,HU,0.0025,0.0015,0.0131,0.0011
+$\sigma_{PC}$ --- Consumer-price wedge,SK,0.0025,0.0015,0.0042,0.0004
+$\sigma_{PC}$ --- Consumer-price wedge,RO,0.0025,0.0015,0.0202,0.0013
+$\sigma_{\varepsilon^C}$ --- Consumption preferences,EU-27,0.0500,0.0300,0.0613,0.0103
+$\sigma_{\varepsilon^C}$ --- Consumption preferences,PL,0.0500,0.0300,0.0821,0.0139
+$\sigma_{\varepsilon^C}$ --- Consumption preferences,CZ,0.0500,0.0300,0.1095,0.0170
+$\sigma_{\varepsilon^C}$ --- Consumption preferences,HU,0.0500,0.0300,0.0383,0.0046
+$\sigma_{\varepsilon^C}$ --- Consumption preferences,SK,0.0500,0.0300,0.1113,0.0192
+$\sigma_{\varepsilon^C}$ --- Consumption preferences,RO,0.0500,0.0300,0.1414,0.0224
+$\sigma_\eta$ --- Domestic price markup,EU-27,0.1000,0.0600,0.0848,0.0183
+$\sigma_\eta$ --- Domestic price markup,PL,0.1000,0.0600,0.1405,0.0257
+$\sigma_\eta$ --- Domestic price markup,CZ,0.1000,0.0600,0.2456,0.0317
+$\sigma_\eta$ --- Domestic price markup,HU,0.1000,0.0600,0.0135,0.0097
+$\sigma_\eta$ --- Domestic price markup,SK,0.1000,0.0600,0.1583,0.0405
+$\sigma_\eta$ --- Domestic price markup,RO,0.1000,0.0600,0.3610,0.0310
+"$\sigma_{\eta,M}$ --- Import price markup",EU-27,0.0200,0.0150,0.0142,0.0013
+"$\sigma_{\eta,M}$ --- Import price markup",PL,0.0200,0.0150,0.0253,0.0026
+"$\sigma_{\eta,M}$ --- Import price markup",CZ,0.0200,0.0150,0.0156,0.0020
+"$\sigma_{\eta,M}$ --- Import price markup",HU,0.0200,0.0150,0.0200,0.0018
+"$\sigma_{\eta,M}$ --- Import price markup",SK,0.0200,0.0150,0.0310,0.0183
+"$\sigma_{\eta,M}$ --- Import price markup",RO,0.0200,0.0150,0.0317,0.0032
+"$\sigma_{\eta,X}$ --- Export price markup",EU-27,0.1000,0.0600,0.0128,0.0015
+"$\sigma_{\eta,X}$ --- Export price markup",PL,0.1000,0.0600,0.0354,0.0053
+"$\sigma_{\eta,X}$ --- Export price markup",CZ,0.1000,0.0600,0.0158,0.0017
+"$\sigma_{\eta,X}$ --- Export price markup",HU,0.1000,0.0600,0.0216,0.0017
+"$\sigma_{\eta,X}$ --- Export price markup",SK,0.1000,0.0600,0.0218,0.0303
+"$\sigma_{\eta,X}$ --- Export price markup",RO,0.1000,0.0600,0.0348,0.0039
+$\sigma_{\varepsilon^X}$ --- Trade,EU-27,0.0050,0.0300,0.0044,0.0004
+$\sigma_{\varepsilon^X}$ --- Trade,PL,0.0050,0.0300,0.0083,0.0007
+$\sigma_{\varepsilon^X}$ --- Trade,CZ,0.0050,0.0300,0.0089,0.0009
+$\sigma_{\varepsilon^X}$ --- Trade,HU,0.0050,0.0300,0.0159,0.0016
+$\sigma_{\varepsilon^X}$ --- Trade,SK,0.0050,0.0300,0.0157,0.0016
+$\sigma_{\varepsilon^X}$ --- Trade,RO,0.0050,0.0300,0.0227,0.0023
+$\sigma_G$ --- Government consumption,EU-27,0.0500,0.0300,0.0036,0.0003
+$\sigma_G$ --- Government consumption,PL,0.0500,0.0300,0.0152,0.0013
+$\sigma_G$ --- Government consumption,CZ,0.0500,0.0300,0.0154,0.0012
+$\sigma_G$ --- Government consumption,HU,0.0500,0.0300,0.0228,0.0018
+$\sigma_G$ --- Government consumption,SK,0.0500,0.0300,0.0068,0.0007
+$\sigma_G$ --- Government consumption,RO,0.0500,0.0300,0.0951,0.0084
+$\sigma_{IG}$ --- Government investment,EU-27,0.0500,0.0300,0.0250,0.0022
+$\sigma_{IG}$ --- Government investment,PL,0.0500,0.0300,0.1240,0.0097
+$\sigma_{IG}$ --- Government investment,CZ,0.0500,0.0300,0.1784,0.0178
+$\sigma_{IG}$ --- Government investment,HU,0.0500,0.0300,0.1806,0.0136
+$\sigma_{IG}$ --- Government investment,SK,0.0500,0.0300,0.2000,0.0218
+$\sigma_{IG}$ --- Government investment,RO,0.0500,0.0300,0.3183,0.0250
+$\sigma_L$ --- Labor supply,EU-27,0.0500,0.0300,0.0220,0.0045
+$\sigma_L$ --- Labor supply,PL,0.0500,0.0300,0.0715,0.0120
+$\sigma_L$ --- Labor supply,CZ,0.0500,0.0300,0.0818,0.0130
+$\sigma_L$ --- Labor supply,HU,0.0500,0.0300,0.0984,0.0140
+$\sigma_L$ --- Labor supply,SK,0.0500,0.0300,0.0856,0.0415
+$\sigma_L$ --- Labor supply,RO,0.0500,0.0300,0.1926,0.0196
+$\sigma_{OH}$ --- Overhead labor,EU-27,0.0050,0.0030,0.0035,0.0011
+$\sigma_{OH}$ --- Overhead labor,PL,0.0050,0.0030,0.0103,0.0026
+$\sigma_{OH}$ --- Overhead labor,CZ,0.0050,0.0030,0.0042,0.0016
+$\sigma_{OH}$ --- Overhead labor,HU,0.0050,0.0030,0.0145,0.0023
+$\sigma_{OH}$ --- Overhead labor,SK,0.0050,0.0030,0.0078,0.0061
+$\sigma_{OH}$ --- Overhead labor,RO,0.0050,0.0030,0.0137,0.0033
+$\sigma_i$ --- Monetary policy,EU-27,0.0025,0.0015,0.0008,0.0001
+$\sigma_i$ --- Monetary policy,PL,0.0025,0.0015,0.0020,0.0002
+$\sigma_i$ --- Monetary policy,CZ,0.0025,0.0015,0.0010,0.0001
+$\sigma_i$ --- Monetary policy,HU,0.0025,0.0015,0.0037,0.0004
+$\sigma_i$ --- Monetary policy,RO,0.0025,0.0015,0.0040,0.0005
+"$\sigma_{rp,E}$ --- Exchange-rate risk premium",EU-27,0.0050,0.0030,0.0023,0.0004
+"$\sigma_{rp,E}$ --- Exchange-rate risk premium",PL,0.0050,0.0030,0.0029,0.0004
+"$\sigma_{rp,E}$ --- Exchange-rate risk premium",CZ,0.0050,0.0030,0.0016,0.0003
+"$\sigma_{rp,E}$ --- Exchange-rate risk premium",HU,0.0050,0.0030,0.0021,0.0002
+"$\sigma_{rp,E}$ --- Exchange-rate risk premium",SK,0.0050,0.0030,0.0083,0.0008
+"$\sigma_{rp,E}$ --- Exchange-rate risk premium",RO,0.0050,0.0030,0.0064,0.0008
+"$\sigma_{rp,K}$ --- Investment risk premium",EU-27,0.0050,0.0030,0.0042,0.0009
+"$\sigma_{rp,K}$ --- Investment risk premium",PL,0.0050,0.0030,0.0123,0.0016
+"$\sigma_{rp,K}$ --- Investment risk premium",CZ,0.0050,0.0030,0.0094,0.0014
+"$\sigma_{rp,K}$ --- Investment risk premium",HU,0.0050,0.0030,0.0061,0.0009
+"$\sigma_{rp,K}$ --- Investment risk premium",SK,0.0050,0.0030,0.0179,0.0021
+"$\sigma_{rp,K}$ --- Investment risk premium",RO,0.0050,0.0030,0.0199,0.0018
+$\sigma_{TR}$ --- Transfers,EU-27,0.0500,0.0300,0.0018,0.0002
+$\sigma_{TR}$ --- Transfers,PL,0.0500,0.0300,0.0095,0.0007
+$\sigma_{TR}$ --- Transfers,CZ,0.0500,0.0300,0.0061,0.0004
+$\sigma_{TR}$ --- Transfers,HU,0.0500,0.0300,0.0103,0.0008
+$\sigma_{TR}$ --- Transfers,SK,0.0500,0.0300,0.0137,0.0153
+$\sigma_{TR}$ --- Transfers,RO,0.0500,0.0300,0.0138,0.0013
+$\sigma_W$ --- Labor costs,EU-27,0.0500,0.0300,0.0458,0.0071
+$\sigma_W$ --- Labor costs,PL,0.0500,0.0300,0.1648,0.0189
+$\sigma_W$ --- Labor costs,CZ,0.0500,0.0300,0.1305,0.0175
+$\sigma_W$ --- Labor costs,HU,0.0500,0.0300,0.1259,0.0190
+$\sigma_W$ --- Labor costs,RO,0.0500,0.0300,0.1488,0.0185
+$\sigma_A$ --- Technology,EU-27,0.0500,0.0300,0.0052,0.0007
+$\sigma_A$ --- Technology,PL,0.0500,0.0300,0.0165,0.0020
+$\sigma_A$ --- Technology,CZ,0.0500,0.0300,0.0121,0.0016
+$\sigma_A$ --- Technology,HU,0.0500,0.0300,0.0163,0.0016
+$\sigma_A$ --- Technology,SK,0.0500,0.0300,0.0406,0.0068
+$\sigma_A$ --- Technology,RO,0.0500,0.0300,0.0333,0.0407
+$\sigma_{P_I}$ --- Investment-specific technology,EU-27,0.0025,0.0015,0.0027,0.0002
+$\sigma_{P_I}$ --- Investment-specific technology,PL,0.0025,0.0015,0.0139,0.0010
+$\sigma_{P_I}$ --- Investment-specific technology,CZ,0.0025,0.0015,0.0138,0.0010
+$\sigma_{P_I}$ --- Investment-specific technology,HU,0.0025,0.0015,0.0149,0.0011
+$\sigma_{P_I}$ --- Investment-specific technology,SK,0.0025,0.0015,0.0131,0.0011
+$\sigma_{P_I}$ --- Investment-specific technology,RO,0.0025,0.0015,0.0262,0.0016

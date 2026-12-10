@@ -1,0 +1,16 @@
+panel,source,key,description,EU-27,PL,CZ,HU,SK,RO
+Panel A: Energy Sector Shares and Trade Exposure,cal,EMSN0,Steady-state net energy imports / GDP,0.023616,0.020047,0.024326,0.03679,0.030809,0.013006
+Panel A: Energy Sector Shares and Trade Exposure,cal,SCE,Household energy share in consumption,0.071532,0.107295,0.104782,0.101002,0.117027,0.064642
+Panel A: Energy Sector Shares and Trade Exposure,ss,E_ECSN,Steady-state household energy / GDP,0.044684,0.064626,0.061223,0.053199,0.069598,0.037806
+Panel A: Energy Sector Shares and Trade Exposure,ss,E_EPSN,Steady-state firm energy input / GDP$^*$,0.04514,0.07475,0.11101,0.080229,0.154652,0.043609
+Panel A: Energy Sector Shares and Trade Exposure,cal,WEMO,Energy share in total imports deflator,0.107326,0.11,0.095,0.115,0.12,0.085
+Panel A: Energy Sector Shares and Trade Exposure,cal,WEXO,Energy share in total exports deflator,0.044434,0.035,0.025,0.03,0.035,0.04
+Panel A: Energy Sector Shares and Trade Exposure,cal,DGPEN,Secular HICP energy inflation drift (quarterly),0.001989,0.001279,0.00293,-0.000476,-0.000229,-0.002142
+"Panel B: Macroeconomic, Production, and Fiscal Ratios",cal,ALPHAE,Labor elasticity in value-added production,0.638294,0.559679,0.548869,0.559454,0.514389,0.51197
+"Panel B: Macroeconomic, Production, and Fiscal Ratios",cal,DELTAE,Quarterly private capital depreciation rate,0.025,0.025,0.025,0.0275,0.025,0.03
+"Panel B: Macroeconomic, Production, and Fiscal Ratios",cal,BGTAR,Target public debt to quarterly GDP ratio,2.4,2.0,1.6,2.6,2.2,1.8
+"Panel B: Macroeconomic, Production, and Fiscal Ratios",cal,GSN,Steady-state gov.\ consumption / GDP,0.220916,0.196804,0.226282,0.235024,0.218379,0.193675
+"Panel B: Macroeconomic, Production, and Fiscal Ratios",cal,TP,Effective corporate profit tax rate,0.2,0.19,0.2,0.11,0.21,0.16
+"Panel B: Macroeconomic, Production, and Fiscal Ratios",cal,TVAT,Effective consumption tax (VAT) rate,0.2,0.2,0.21,0.26,0.19,0.18
+"Panel B: Macroeconomic, Production, and Fiscal Ratios",cal,TW0,Steady-state labor income tax rate,0.2,0.15,0.16,0.16,0.15,0.14
+"Panel B: Macroeconomic, Production, and Fiscal Ratios",cal,SSC,Social security contribution rate,0.2,0.2,0.26,0.22,0.25,0.21

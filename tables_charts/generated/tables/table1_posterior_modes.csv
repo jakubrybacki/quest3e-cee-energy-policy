@@ -1,0 +1,25 @@
+Parameter,Economy,Prior mean,Prior SD,Mode,Local SE
+$\alpha^{EN}$ --- Border commodity cost share,EU-27,0.2500,0.0400,0.2629,0.0181
+$\alpha^{EN}$ --- Border commodity cost share,PL,0.1269,0.0400,0.1438,0.0283
+$\alpha^{EN}$ --- Border commodity cost share,CZ,0.2000,0.0400,0.1412,0.0302
+$\alpha^{EN}$ --- Border commodity cost share,HU,0.2909,0.0400,0.2757,0.0298
+$\alpha^{EN}$ --- Border commodity cost share,SK,0.2349,0.0400,0.1374,0.1315
+$\alpha^{EN}$ --- Border commodity cost share,RO,0.1058,0.0400,0.1597,0.0000
+$\gamma_{PEN}$ --- Retail energy price adjustment cost,EU-27,4.0000,3.0000,0.8246,0.2078
+$\gamma_{PEN}$ --- Retail energy price adjustment cost,PL,4.0000,3.0000,0.9397,0.4037
+$\gamma_{PEN}$ --- Retail energy price adjustment cost,CZ,4.0000,3.0000,0.2188,1.4297
+$\gamma_{PEN}$ --- Retail energy price adjustment cost,HU,4.0000,3.0000,1.0976,0.3649
+$\gamma_{PEN}$ --- Retail energy price adjustment cost,SK,4.0000,3.0000,0.4158,2.8334
+$\gamma_{PEN}$ --- Retail energy price adjustment cost,RO,4.0000,3.0000,0.6517,0.0066
+"$\rho_{\eta,EN}$ --- Retail energy wedge persistence",EU-27,0.8500,0.0750,0.8559,0.0734
+"$\rho_{\eta,EN}$ --- Retail energy wedge persistence",PL,0.8500,0.0750,0.9719,0.0248
+"$\rho_{\eta,EN}$ --- Retail energy wedge persistence",CZ,0.8500,0.0750,0.9165,0.0483
+"$\rho_{\eta,EN}$ --- Retail energy wedge persistence",HU,0.8500,0.0750,0.8514,0.0600
+"$\rho_{\eta,EN}$ --- Retail energy wedge persistence",SK,0.8500,0.0750,0.8428,0.2806
+"$\rho_{\eta,EN}$ --- Retail energy wedge persistence",RO,0.8500,0.0750,0.7924,0.0020
+"$\sigma_{\eta,EN}$ --- Retail energy wedge",EU-27,0.0200,0.0150,0.0212,0.0023
+"$\sigma_{\eta,EN}$ --- Retail energy wedge",PL,0.0200,0.0150,0.0243,0.0033
+"$\sigma_{\eta,EN}$ --- Retail energy wedge",CZ,0.0200,0.0150,0.0399,0.0064
+"$\sigma_{\eta,EN}$ --- Retail energy wedge",HU,0.0200,0.0150,0.0487,0.0063
+"$\sigma_{\eta,EN}$ --- Retail energy wedge",SK,0.0200,0.0150,0.0231,0.0043
+"$\sigma_{\eta,EN}$ --- Retail energy wedge",RO,0.0200,0.0150,0.0433,0.0228

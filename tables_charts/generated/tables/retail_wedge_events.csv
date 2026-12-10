@@ -1,0 +1,12 @@
+economy,quarter,innovation,sigma,standardized,peak,event
+EU28,2022Q4,0.0608710785085,0.0211708834776552,2.8752261837700988,True,
+PL,2022Q2,0.118315828887,0.024258686953681,4.877256098522959,True,"Embargo on Russian coal took effect on 16 April; solid-fuel HICP (COICOP 04.5.4) surged in April--June."
+PL,2023Q1,0.0660703253253,0.024258686953681,2.7235738459980627,False,VAT returned to 23\% in January as the electricity price freeze took effect.
+CZ,2021Q4,-0.0178404126693,0.0398933931568543,-0.44720218706777876,False,VAT waived on electricity and gas in November and December.
+CZ,2022Q1,0.101389064791,0.0398933931568543,2.541500152477749,False,VAT waiver expired on 1 January.
+CZ,2022Q4,-0.106687594036,0.0398933931568543,-2.6743173641941618,False,Savings tariff introduced and renewable-energy charge waived in October.
+CZ,2023Q1,0.286631369443,0.0398933931568543,7.184933312541561,True,Savings tariff expired and commodity price ceilings took effect in January.
+HU,2022Q1,-0.165404615723,0.0487246322854497,-3.3946816623261338,True,"HUF 480/liter fuel price cap (from Nov. 2021; statutory from Jan. 1) held motor-fuel HICP flat."
+HU,2022Q3,0.137251905366,0.0487246322854497,2.8168895059468015,False,Higher administered utility rate above the consumption threshold from August.
+SK,2021Q1,-0.087431850767,0.0231202718563358,-3.781609978908638,True,
+RO,2022Q2,0.183060259865,0.0433017164346373,4.227552044993971,True,Consumption-band electricity ceilings took effect on 1 April.

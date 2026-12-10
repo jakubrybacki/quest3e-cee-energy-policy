@@ -1,0 +1,70 @@
+name,kind,label,prior,prior_mean,prior_std,mode,std_at_mode
+E_EPS_C,stderr,"Consumption preference shock, std",gamma,0.05,0.03,0.141449624482043,0.0223512475756324
+E_EPS_ETA,stderr,"Price mark-up shock, std",gamma,0.1,0.06,0.360961787079715,0.0310250470269559
+E_EPS_ETAM,stderr,"Import price mark-up shock, std",gamma,0.02,0.015,0.0316826384985303,0.003209680741323
+E_EPS_ETAX,stderr,"Export price mark-up shock, std",gamma,0.1,0.06,0.0347711445478214,0.0039099298508677
+E_EPS_EX,stderr,"Trade shock, std",gamma,0.005,0.03,0.0226720258415294,0.0022852473984489
+E_EPS_G,stderr,"Government consumption shock, std",gamma,0.05,0.03,0.09512269109757,0.0083532821963651
+E_EPS_IG,stderr,"Government investment shock, std",gamma,0.05,0.03,0.318276777243192,0.0249889442642494
+E_EPS_L,stderr,"Labour supply (leisure) shock, std",gamma,0.05,0.03,0.192615337242676,0.0196448926112334
+E_EPS_LOL,stderr,"Overhead labour shock, std",gamma,0.005,0.003,0.0136845948858925,0.003334619627804
+E_EPS_M,stderr,"Monetary policy shock, std",gamma,0.0025,0.0015,0.0039664158449998,0.0005310305508233
+E_EPS_RPREME,stderr,"Exchange-rate risk premium shock, std",gamma,0.005,0.003,0.0064236682337513,0.0007683719471609
+E_EPS_RPREMK,stderr,"Investment risk premium shock, std",gamma,0.005,0.003,0.0198895089829749,0.0017517071325257
+E_EPS_TR,stderr,"Transfers shock, std",gamma,0.05,0.03,0.0138160723037374,0.0012648089788244
+E_EPS_W,stderr,"Labour cost shock, std",gamma,0.05,0.03,0.148793154135378,0.0185193670470846
+E_EPS_Y,stderr,"Technology (TFP) shock, std",gamma,0.05,0.03,0.0333336154154726,0.0407362218916432
+E_EPS_ETAEN,stderr,"Retail energy mark-up shock, std",gamma,0.02,0.015,0.0433017164346373,0.0227724740647669
+E_EPS_PC,stderr,"Consumer-price wedge shock, std",gamma,0.0025,0.0015,0.0202170445215187,0.0013439910633655
+E_EPS_PPI,stderr,"Investment-specific technology shock, std",gamma,0.0025,0.0015,0.0261687805199028,0.0016090822698574
+G1E,param,Gov. consumption response to output gap change,beta,0.0,0.6,-1.1043244608019,9.97201086953943e-06
+GAMIE,param,Capital adjustment cost,gamma,30.0,20.0,33.8552863669216,1.48342060314479e-06
+GAMI2E,param,Investment adjustment cost,gamma,15.0,10.0,0.175689711712064,6.39632580736078e-05
+GAMLE,param,Labour adjustment cost,gamma,30.0,20.0,6.83798212437894,0.0014465778168412
+GAMPE,param,Price adjustment cost,gamma,30.0,20.0,14.6896772906645,1.14050158295778e-05
+GAMPME,param,Import price adjustment cost,gamma,30.0,20.0,0.0998196242391646,3.35300334505156e-05
+GAMPXE,param,Export price adjustment cost,gamma,30.0,20.0,0.1830448178105,2.59095920326791e-07
+GAMWE,param,Wage adjustment cost,gamma,2.0,1.5,1.55663243544576,1.08074607979027e-06
+GSLAG,param,Gov. consumption smoothing,beta,0.0,0.4,-0.408246384070174,1.35975619091432e-07
+GVECM,param,Gov. consumption error correction,beta,-0.5,0.2,-0.0504919263353274,1.13831294287223e-05
+HABE,param,Consumption habit,beta,0.45,0.1,0.20369548909726,1.32612648063541e-06
+HABLE,param,Leisure habit,beta,0.7,0.1,0.915526650972531,5.23082410552001e-07
+IG1E,param,Gov. investment response to output gap change,beta,0.0,0.6,-0.784358614637848,4.74848609656521e-05
+IGSLAG,param,Gov. investment smoothing,beta,0.5,0.2,0.0292357756022996,4.75177160250517e-07
+IGVECM,param,Gov. investment error correction,beta,-0.5,0.2,-0.952457856472799,1.88653023023235e-06
+ILAGE,param,Interest-rate smoothing,beta,0.85,0.075,0.950242296088552,0.0016844647579165
+KAPPAE,param,Labour supply curvature,gamma,1.25,0.5,0.613576149720473,1.05439694435926e-06
+RHOCE,param,AR consumption preference,beta,0.85,0.075,0.841298800505974,7.63331953241134e-06
+RHOETA,param,AR price mark-up,beta,0.5,0.2,0.061220226608367,1.11702442308041e-05
+RHOETAM,param,AR import price mark-up,beta,0.85,0.075,0.842044276662121,5.99322530633034e-05
+RHOETAX,param,AR export price mark-up,beta,0.85,0.075,0.831314453184768,4.7446971420852e-07
+RHOGE,param,AR gov. consumption shock,beta,0.5,0.2,0.117795824090888,0.0004467502365061
+RHOIG,param,AR gov. investment shock,beta,0.85,0.075,0.77600742264837,4.31127549396066e-05
+RHOLE,param,AR labour supply,beta,0.85,0.075,0.600143470030617,0.0508177453307396
+RHOL0,param,Trend employment smoothing,beta,0.95,0.02,0.9647292893353,1.34419572904017e-06
+RHOPCPM,param,Import demand lag,beta,0.5,0.2,0.280304525836974,0.0003591012429894
+RHOPWPX,param,Export demand lag,beta,0.5,0.2,0.288131208260166,0.0003138654242578
+RHORPE,param,AR exchange-rate risk premium,beta,0.85,0.075,0.936415089355934,0.0004926660239763
+RHORPK,param,AR investment risk premium,beta,0.85,0.075,0.877197513855377,0.0003349094947932
+RHOUCAP0,param,Trend capacity utilisation smoothing,beta,0.95,0.02,0.957979612526908,1.79167797517491e-06
+RPREME,param,External risk premium on net foreign assets,beta,0.02,0.008,0.0015486539685623,2.1846240395715e-07
+RPREMK,param,Equity risk premium,beta,0.02,0.008,0.0250090034497207,8.17412148246779e-07
+SE,param,Home bias (domestic share),beta,0.8,0.08,0.63055879524149,6.83401808729733e-05
+SFPE,param,"Forward-looking share, prices",beta,0.5,0.2,0.963493984509609,1.18880693804971e-06
+SFPME,param,"Forward-looking share, import prices",beta,0.5,0.2,0.590494861297383,2.19673873998131e-05
+SFPXE,param,"Forward-looking share, export prices",beta,0.5,0.2,0.760339202068535,0.0027170087106139
+SFWE,param,"Forward-looking share, wages",beta,0.5,0.2,0.893007639164685,1.44296018566498e-07
+SIGC,param,Risk aversion (consumption),gamma,2.0,1.0,3.16694738353118,4.50936339185826e-05
+SIGEXE,param,Export price elasticity,gamma,1.25,0.5,1.58008204545041,0.0001232241552036
+SIGIME,param,Import price elasticity,gamma,1.25,0.5,3.06215893720837,6.72492400454951e-06
+SLC,param,Share of liquidity-constrained households,beta,0.5,0.1,0.509704549486628,9.05776902161196e-06
+TINFE,param,"Taylor rule, inflation",beta,2.0,0.4,2.4015197583953,0.0001468325378703
+TR1E,param,Transfers response to employment gap,beta,0.0,0.6,0.537834326949528,1.03965481494104e-07
+RHOTR,param,AR transfers shock,beta,0.85,0.075,0.772209166385146,6.45976578714081e-05
+TYE1,param,"Taylor rule, output gap level",beta,0.3,0.2,0.603288401791296,0.0007748708006738
+TYE2,param,"Taylor rule, output gap change",beta,0.3,0.2,0.107168142537488,4.65695889530521e-05
+WRLAG,param,Real wage rigidity,beta,0.5,0.1,0.302368930696438,3.11952428279125e-06
+ALPHAEN,param,Commodity cost share in energy (pass-through),beta,0.1058,0.04,0.159749070483904,3.67902798523246e-05
+GAMPEN,param,Retail energy price adjustment cost,gamma,4.0,3.0,0.651711069759763,0.0066154252661056
+RHOETAEN,param,AR retail energy mark-up,beta,0.85,0.075,0.792443144589437,0.0020144631417211
+RHOPC,param,AR consumer-price wedge,beta,0.85,0.075,0.977320546007088,5.23746441408894e-05

@@ -1,0 +1,109 @@
+{
+ "config": {
+  "geo": "CZ",
+  "rate_geo": "CZ",
+  "foreign_rate_geo": "EA",
+  "partners": [
+   "EA20",
+   "PL",
+   "HU",
+   "RO",
+   "SE",
+   "DK",
+   "US",
+   "UK",
+   "CH",
+   "JP",
+   "KR",
+   "CA",
+   "NO"
+  ],
+  "weight_years": [
+   2010,
+   2019
+  ],
+  "cp_unit": "CP_MNAC",
+  "clv_unit": "CLV20_MNAC",
+  "gov_unit": "MIO_NAC",
+  "data_start": "1995Q1",
+  "est_start": "1999Q1",
+  "est_end": "2019Q4",
+  "data_end": "",
+  "gp0": 0.005,
+  "betae": 0.991,
+  "rate_constant": true,
+  "taue": 0.11,
+  "detrend_wage_share": true,
+  "energy": true,
+  "max_age_days": 36500
+ },
+ "sample": {
+  "first": "1995Q2",
+  "last": "2026Q2",
+  "nobs_total": 125
+ },
+ "trends": {
+  "dgpm": -0.004567244999611243,
+  "dgpx": -0.004566297896637316,
+  "dgpi": -0.002036255364964789,
+  "dgpc": 0.0004189747667463057,
+  "dgim": 0.010503774572344717,
+  "dgex": 0.012232819216554022,
+  "dgc": -0.0006499829335176326,
+  "dgi": -0.0010165886869329694,
+  "dgig": -0.0004247948225130837,
+  "dgg": -0.0035715412976382497,
+  "dger": -0.004322565323051178,
+  "dgyw": -0.002652186420505418,
+  "dgws": 0.00023469511219211548,
+  "dgtrw": 0.0006644955445466745
+ },
+ "gdp_rescaling": 0.9848191026072702,
+ "weights": {
+  "EA20": 0.73997526002474,
+  "PL": 0.08548591451408549,
+  "HU": 0.03235696764303236,
+  "RO": 0.013701986298013703,
+  "SE": 0.014759985240014761,
+  "DK": 0.00932099067900932,
+  "US": 0.02227697772302228,
+  "UK": 0.044366955633044367,
+  "CH": 0.013802986197013803,
+  "JP": 0.008735991264008737,
+  "KR": 0.010420989579010421,
+  "CA": 0.001670998329001671,
+  "NO": 0.003123996876003124
+ },
+ "foreign_var_max_eigenvalue": 0.9026337071966245,
+ "wage_share": 0.4884931826656054,
+ "betae": 0.991,
+ "rate_constants": {
+  "E_INOM": -0.00842953,
+  "E_INOMW": -0.00942008
+ },
+ "vintage": {
+  "namq_10_gdp": "2026-12-01T23:00:00+0100",
+  "gov_10q_ggnfa": "2026-10-21T11:00:00+0200",
+  "naidq_10_gdp": "2026-12-02T23:00:00+0100"
+ },
+ "deviations": [
+  "Population: total population from quarterly national accounts (authors: working-age population).",
+  "Trends are fitted on the estimation sample and anchored at its mid-point (authors: anchored at 2000Q2 / end of sample).",
+  "GDP is rescaled by a constant so that the mean trade balance is zero, in nominal and real terms alike (authors: additive shift of nominal GDP only).",
+  "The real exchange rate is detrended and demeaned as a whole (authors: nominal rate detrended, level left to index bases).",
+  "Relative import and export prices are demeaned on the estimation sample (authors: level left to index bases).",
+  "The wage share is detrended (log-linear trend on the estimation sample); the authors left its trend in the data. In the EU-27 aggregate the trend largely reflects the falling share of self-employment.",
+  "Government investment and transfers: quarterly Eurostat data from 2002 (seasonally adjusted here with STL); earlier quarters interpolate the annual ratio to GDP.",
+  "Foreign block: trade-weighted aggregate of the partner countries listed in the configuration; import and export deflators are national-accounts deflators and include intra-area trade and energy products.",
+  "The domestic and foreign short rates are shifted by the constants of their measurement equations, so that their mean real rate on the estimation sample equals the steady-state real rate of the model (authors: no constants)."
+ ],
+ "energy_targets": {
+  "EMYN0_NET": 0.024326,
+  "SCE_NA": 0.104782,
+  "WPME": 0.095,
+  "WPXE": 0.025,
+  "DGPEN": 0.00293,
+  "RHOPEW2": 0.244116,
+  "SD_PEW": 0.090711
+ }
+}

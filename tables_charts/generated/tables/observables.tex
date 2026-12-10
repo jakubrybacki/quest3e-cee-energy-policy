@@ -1,0 +1,30 @@
+{\small\setlength{\tabcolsep}{3pt}\begin{longtable}{@{}lp{2.8cm}>{\raggedright\arraybackslash}p{2.7cm}>{\raggedright\arraybackslash}p{7.3cm}@{}}
+\caption{Quarterly observables and their measurement}\label{tab:observables}\\\toprule
+Symbol & Series & Source & Measurement \\\midrule
+\endfirsthead
+\toprule
+Symbol & Series & Source & Measurement \\\midrule
+\endhead
+\bottomrule\endfoot
+$\log(C/Y)$ & Consumption share & National Accounts & Log ratio of real household and NPISH consumption to GDP; share trend removed. \\
+$q$ & Real exchange rate & Foreign, National Accounts & Log effective nominal exchange rate times the foreign deflator divided by the domestic GDP deflator, linearly detrended. \\
+$\log(G/Y)$ & Government consumption & National Accounts & Log real government consumption relative to real GDP, adjusted for the share trend. \\
+$\log(I_N^G/Y_N)$ & Public investment & Fiscal, National Accounts & Log detrended government gross fixed capital formation at current prices divided by nominal GDP. \\
+$\log(I_N/Y_N)$ & Private investment & Fiscal, National Accounts & Log detrended nominal private investment divided by nominal GDP. Private investment is total less government investment. \\
+$\log L$ & Employment & Labor & Employment divided by trend population; remove the linear slope from the ratio, then take logs. \\
+$g_Y$ & Real GDP growth & National Accounts, Labor & Quarterly log change in real GDP divided by trend population. \\
+$\log(Y_{pc}/w^r)$ & Output relative to wages & National Accounts, Labor & Log real GDP per trend capita relative to the GDP-deflated wage per employee. Wage-share trend adjustment where enabled. \\
+$i$ & Domestic short rate & Rates & Annual rate divided by 400, less the measurement offset. Omitted for Slovakia. \\
+$\pi$ & GDP inflation & National Accounts & Quarterly log change in nominal GDP divided by chain-linked real GDP. \\
+$p^M$ & Relative import price & National Accounts & Log import deflator relative to the GDP deflator, detrended and centered. Includes energy imports. \\
+$p^X$ & Relative export price & National Accounts & Log export deflator relative to the GDP deflator, detrended and centered. Includes energy exports. \\
+$TR/W$ & Transfers & Fiscal, National Accounts, Labor & Cash social benefits divided by the wage bill, with the log-linear trend removed from the ratio. \\
+$i^F$ & Foreign short rate & Rates, Foreign & Euro-area three-month rate for the CEE-5; partner-weighted rates for the EU benchmark. Divide by 400 and adjust for the measurement constant. \\
+$\pi^F$ & Foreign inflation & Foreign & Quarterly log change in the trade-weighted partner GDP deflator. \\
+$\log(Y^F/Y)$ & Relative foreign output & Foreign, National Accounts & Log trade-weighted foreign real GDP relative to domestic real GDP, linearly detrended. \\
+$\pi^{Y/I}$ & Relative investment inflation & National Accounts & Quarterly log change in the GDP deflator divided by the trend-adjusted investment deflator. \\
+$\pi^{EN}$ & Retail energy inflation & HICP & Seasonally adjust the monthly energy index, average three months per quarter and take the quarterly log change. \\
+$p^b$ & Border energy price & Trade, Foreign, National Accounts & Quarterly EU fuel import unit value in domestic currency, relative to the GDP deflator. Log ratio centered on the reference period. \\
+$\pi^C$ & Consumption inflation & National Accounts & Quarterly log change in the private consumption deflator after removing its trend relative to the GDP deflator. \\
+$z^{LH}$ & Hours shortfall & Hours & Negative deviation of log hours per employed person from its fitted linear trend. Observed only in 2020Q1--2021Q4. \\
+\end{longtable}}

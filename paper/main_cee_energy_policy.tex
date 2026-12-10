@@ -1,0 +1,726 @@
+\documentclass[11pt,a4paper]{article}
+
+% ============================================================================
+% Packages (Elsevier / Energy Policy compatible standard)
+% ============================================================================
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{setspace}
+\onehalfspacing
+
+\usepackage{amsmath,amssymb,amsfonts,mathtools}
+\usepackage{booktabs,multirow,tabularx,threeparttable,longtable}
+\usepackage{graphicx}
+\usepackage{subcaption}
+\captionsetup[figure]{font=large}
+\usepackage{xcolor}
+\usepackage[round,authoryear]{natbib}
+\usepackage[bookmarksnumbered=true,bookmarksopen=true,bookmarksopenlevel=2,colorlinks=true,linkcolor=blue!70!black,citecolor=blue!70!black,urlcolor=blue!70!black]{hyperref}
+
+% Path to cross-country comparison figures generated directly in outputs/paper_figures/
+\graphicspath{{../tables_charts/generated/charts/}}
+
+% ============================================================================
+% Title & Metadata (Targeted at Energy Policy, Elsevier)
+% ============================================================================
+\title{\textbf{Tariff smoothing or income support? Retail energy pricing and household protection in Central and Eastern Europe}}
+
+\author{
+  Jakub Rybacki\thanks{Kozminski University. E-mail: \href{mailto:jrybacki@kozminski.edu.pl}{\texttt{jrybacki@kozminski.edu.pl}}. ORCID: \href{https://orcid.org/0000-0001-7248-9536}{0000-0001-7248-9536}.} \quad and \quad
+  Mateusz Mierzejewski\thanks{Krakow University of Economics. E-mail: \href{mailto:mateusz.mierzejewski@uek.krakow.pl}{\texttt{mateusz.mierzejewski@uek.krakow.pl}}. ORCID: \href{https://orcid.org/0000-0001-8542-2373}{0000-0001-8542-2373}.}
+}
+
+\date{\today}
+
+\begin{document}
+
+\maketitle
+
+% ============================================================================
+% HIGHLIGHTS (Mandatory for Energy Policy submissions - max 85 chars per bullet)
+% ============================================================================
+\noindent\fbox{\parbox{0.97\textwidth}{%
+\textbf{Highlights}
+\begin{itemize}\setlength\itemsep{2pt}
+    \item Wholesale energy shares span 13.7\%--27.6\% in CEE-5; retail rigidities 0.22--1.10.
+    \item Energy shocks cut 2023Q4 private consumption by 0.23\%--0.91\% in four CEE economies.
+    \item Strong smoothing halves Q1 inflation (0.57 vs.\ 1.34 pp) but widens margin losses.
+    \item A 0.18\% annual-GDP voucher lifts constrained Q1 consumption from $-0.50\%$ to $+0.53\%$.
+    \item Targeted vouchers add 0.15 pp Q1 inflation yet retain 89\% of 5-year energy savings.
+\end{itemize}
+}}
+
+\bigskip
+
+% ============================================================================
+% ABSTRACT
+% ============================================================================
+\begin{abstract}
+\noindent
+We estimate how wholesale energy price shocks pass through to household tariffs in Poland, Czechia, Hungary, Slovakia, and Romania (CEE-5) using an energy-extended dynamic stochastic general equilibrium model (QUEST III-EN) with the EU-27 as a benchmark. Estimated wholesale border energy shares span 13.7\%--27.6\% across the CEE-5, and retail tariff adjustment costs range from 0.22 to 1.10. Historical decompositions indicate that 2021--2023 energy shocks left 2023Q4 private consumption 0.23\%--0.91\% below the no-energy-shock counterfactual in four CEE economies. In a Polish policy counterfactual following a 0.20 log-point world energy price innovation, strong tariff smoothing cuts the initial retail tariff jump from 2.69\% (under flexible pricing) to 0.62\% and halves first-quarter annualized inflation (0.57 vs.\ 1.34 percentage points), but widens the first-year retailer margin shortfall from 0.01 to 0.14 percentage points of annual GDP. Under flexible pricing, adding a targeted voucher costing 0.041\% of annual GDP on impact (0.180\% over 40 quarters) shifts the initial consumption response of liquidity-constrained households from $-0.50\%$ to $+0.53\%$ and lowers their five-year average consumption loss from 0.57\% to 0.35\%. Although the transfer adds 0.15 percentage points to initial annualized inflation and weakens the first-quarter drop in household energy use from 0.38\% to 0.14\%, it retains 89\% of the five-year average energy-use reduction achieved under flexible pricing.
+
+\medskip
+\noindent \textbf{Keywords:} Energy price shocks, Wholesale-to-retail pass-through, Tariff smoothing, Household income support, Central and Eastern Europe, QUEST III-EN.\\
+\noindent \textbf{JEL Classification:} E31, E52, F41, H23, Q43, Q48.
+\end{abstract}
+
+\newpage
+
+% ============================================================================
+% 1. INTRODUCTION
+% ============================================================================
+\section{Introduction}
+\label{sec:introduction}
+
+When wholesale energy prices surge, governments must decide how to protect households while preserving incentives to reduce energy use. Smoothing retail tariffs can cushion the immediate effect on household budgets and inflation, but it also weakens the price signal to conserve energy and may shift inflationary pressure into later periods. Targeted income transfers can support households facing liquidity constraints while allowing retail prices to reflect higher energy costs. We study this trade-off in the context of the 2021--2023 European energy crisis. We estimate how external energy price shocks pass through to household prices and the wider economy in Poland, Czechia, Hungary, Slovakia, and Romania (CEE-5), and use the estimated model for Poland to compare retail tariff smoothing with more flexible pricing, with and without targeted transfers.
+
+The CEE-5 provide a particularly relevant setting for studying these mechanisms. Before the crisis, direct energy expenditure accounted for 10.1--11.7\% of household consumption in Poland, Czechia, Hungary, and Slovakia, compared with 7.15\% in the EU-27. Exposure to external energy costs also differed substantially: net energy imports accounted for 3.68\% of GDP in Hungary and 3.08\% in Slovakia, compared with 2.36\% in the EU-27 and 1.30\% in Romania. These structural differences were accompanied by considerable variation in retail energy pricing arrangements. Hungary maintained longstanding utility price caps (\emph{rezsics\"okkent\'es}), Romania introduced crisis-related tariff ceilings from November 2021, with revised household rates in February and April 2022, Poland combined regulated tariffs with temporary relief measures, and Slovakia supplemented its annual tariff formula with a fixed household electricity commodity price for 2023--2024. Czechia operated a more liberalized retail energy market, where the October 2021 exit of the Bohemia Energy group affected about 900,000 electricity and gas customers. These institutional differences potentially altered both the magnitude and timing of energy price pass-through.
+
+Broader macroeconomic characteristics may further amplify or mitigate the transmission of energy shocks. The home-bias parameter ranges from $0.63$ to $0.81$ across the CEE-5, compared with $0.83$ in the EU-27 benchmark. Monetary arrangements also differ across the sample. Slovakia is a euro-area member from 2009Q1 (modeled with a currency-union closure and exogenous ECB policy rate), while Poland, Czechia, Hungary, and Romania operate independent inflation-targeting regimes with flexible exchange rates (Romania is estimated from 2005Q1 following its adoption of inflation targeting and leu redenomination). The interaction between energy exposure, domestic price-setting mechanisms, and monetary policy therefore provides several channels through which a common external shock may generate heterogeneous inflation and output responses.
+
+Recent DSGE research for the euro area has advanced the structural modeling of energy shocks by distinguishing natural gas from crude oil, explicitly accounting for their use in production and consumption, and allowing for gradual adjustment in domestic energy prices \citep{pataracchia2025quest}. Our analysis complements this literature by shifting the focus from aggregate transmission to cross-country heterogeneity in economies characterized by different retail pricing institutions and monetary arrangements. We call our energy extension of the European Commission's QUEST III framework QUEST III-EN. We estimate it separately for each of the five countries and for the EU-27 aggregate, which serves as a benchmark. The model distinguishes between wholesale energy costs borne by firms and retail energy prices paid by households. External disturbances are represented by shocks to the aggregate border energy price, while household retail prices exhibit gradual adjustment and may diverge from wholesale marginal energy costs through a stochastic retail pricing wedge. This framework allows us to examine how alternative domestic pricing mechanisms shape the propagation of external energy shocks.
+
+We make three contributions to the literature. First, using the estimated model for Poland, we compare strong retail tariff smoothing with flexible pricing, with and without a targeted lump-sum voucher directed to liquidity-constrained households. Strong smoothing halves first-quarter annualized inflation ($0.57$ versus $1.34$ percentage points) relative to flexible pricing, but widens the first-year retailer margin shortfall from $0.01$ to $0.14$ percentage points of annual GDP. By contrast, a targeted voucher costing $0.180\%$ of annual GDP over 40 quarters ($0.041\%$ on impact) lifts constrained households' initial consumption response from $-0.50\%$ to $+0.53\%$ and reduces their five-year average loss from $0.57\%$ to $0.35\%$, adding $0.15$ percentage points to first-quarter annualized inflation while retaining $89\%$ of the five-year energy savings achieved under flexible pricing. We also examine how these responses depend on tariff adjustment costs and energy substitution.
+
+Second, we quantify cross-country heterogeneity in wholesale exposure and retail energy price-setting mechanisms by jointly estimating the border commodity cost share (anchored to Eurostat supply-and-use tables), retail energy price adjustment costs, and the stochastic process governing the retail pricing wedge. Across the CEE-5, estimated wholesale border energy shares span $13.7\%$ in Slovakia to $27.6\%$ in Hungary ($26.3\%$ in the EU-27), while retail price adjustment costs range from $0.22$ in Czechia to $1.10$ in Hungary, although local uncertainty limits the precision of the country ranking.
+
+Third, we quantify the macroeconomic consequences of energy disturbances during the recent energy crisis using Kalman-smoothed historical shock decompositions. The two energy shocks added $1.82$ percentage points to Q4-on-Q4 consumption inflation in Czechia and $1.50$ in Slovakia in 2022, compared with $2.14$ in the EU-27, weighed on GDP growth in all six economies in both 2021 and 2022, and left 2023Q4 real private consumption $0.23\%$--$0.91\%$ below the no-energy-shock counterfactual in four CEE economies ($0.50\%$ in the EU-27).
+
+The remainder of the paper is organized as follows. Section~\ref{sec:literature} reviews the macroeconomic literature on energy shocks and discusses retail energy pricing arrangements in CEE. Section~\ref{sec:methodology} introduces the structural model and its country-specific calibration. Section~\ref{sec:results} presents the parameter estimates, impulse responses, historical shock decompositions for 2020--2025, and policy simulations for Poland. Section~\ref{sec:policy} discusses the policy implications and concludes.
+
+% ============================================================================
+% 2. LITERATURE REVIEW & INSTITUTIONAL CONTEXT IN CEE
+% ============================================================================
+\section{Literature Review and Institutional Energy Context in CEE}
+\label{sec:literature}
+
+This section reviews the literature on the macroeconomic 
+transmission of energy price shocks and the effectiveness of 
+alternative fiscal policy responses. We then discuss empirical 
+evidence on energy price pass-through and the institutional 
+heterogeneity of retail energy markets across the CEE-5. 
+Finally, we examine how existing macroeconomic models represent 
+energy-related disturbances and motivate our extension of the 
+QUEST III framework.
+
+The literature on oil price shocks provides a foundation for 
+understanding why the macroeconomic consequences of external 
+energy price disturbances differ across economies and over time. 
+\citet{blanchard2007macroeconomic} attribute the smaller effects 
+of oil shocks in the 2000s than in the 1970s to a combination 
+of lower oil intensity, more flexible labor markets, improved 
+monetary policy, and fewer concurrent adverse shocks. In a 
+two-country model with incomplete financial markets, 
+\citet{bodenstein2011oil} find that higher oil prices transfer 
+purchasing power towards energy exporters and reduce consumption 
+in importing economies. \citet{natal2012monetary} shows that 
+fully stabilizing prices after an oil price shock can be costly 
+in welfare terms when energy enters both production and household 
+consumption. These findings suggest that the macroeconomic 
+consequences of energy price disturbances depend not only on 
+the magnitude of the external shock but also on the structural 
+characteristics of the affected economies and their policy 
+responses.
+
+When wholesale energy prices rise, governments can protect 
+households by limiting increases in retail tariffs or by 
+supporting household incomes. These instruments differ in 
+their effects on household incentives. While energy price 
+subsidies reduce the marginal cost of energy consumption 
+relative to the unsubsidized price, lump-sum transfers support 
+disposable income without directly altering the price households 
+face for an additional unit of energy. Consequently, the two 
+instruments may have different implications for inflation, 
+household consumption, and energy demand. In a 
+heterogeneous-agent model of energy-importing economies, 
+\citet{auclert2023managing} find that higher energy prices 
+depress real incomes and output even without monetary tightening 
+when households have high propensities to consume and limited 
+scope to substitute away from energy. Energy subsidies can 
+cushion the domestic shock in their model, but they impose 
+costs on other importing economies by sustaining global energy 
+demand. In a DSGE model calibrated to Sweden, 
+\citet{gustafsson2025macroeconomic} find that investment 
+subsidies reduce energy prices most in the short to medium run, 
+whereas household vouchers deliver greater welfare gains by 
+providing immediate compensation to households with limited 
+savings. For Germany, \citet{blanz2024fiscal} find that the 
+welfare ranking of transfers and energy price subsidies depends 
+on the beneficiaries and the financing of fiscal support. 
+Lower-income households favor debt financing because it helps 
+them smooth consumption, while higher-income households favor 
+tax financing. Taken together, these studies highlight a 
+trade-off between protecting household purchasing power and 
+preserving incentives to adjust energy consumption. The relative 
+effectiveness of alternative policy instruments depends on 
+household liquidity constraints, the responsiveness of energy 
+demand to prices, and the design and financing of fiscal support.
+
+Evaluating these policies requires distinguishing the energy 
+costs borne by firms from the retail prices paid by households. 
+Using French manufacturing microdata, \citet{lafrogne2023cost} 
+find that firms fully pass through increases in energy-driven 
+production costs, while price responses to cost declines are 
+smaller. Despite full upward pass-through, the energy price 
+surge accounted for approximately one-tenth of manufacturing 
+producer-price growth in their analysis because energy represents 
+a relatively small share of variable costs. Evidence from retail 
+fuel markets further illustrates the role of pricing mechanisms 
+in the transmission of energy-related cost and tax changes. 
+For Germany's 2022 fuel tax cut, \citet{kahl2024was} finds high 
+but incomplete pass-through to retail petrol prices, with 
+substantial variation over time and across regions. At the 
+wholesale stage, \citet{gregor2026rise} find that German 
+suppliers retained part of the petrol tax cut, while the 
+apparent shortfall in diesel pass-through reflected a separate 
+supply shock. Although these studies examine different segments 
+of energy markets, their findings illustrate how firms' pricing 
+decisions, market conditions, and the design of policy 
+interventions can affect both the magnitude and timing of 
+energy price transmission.
+
+These mechanisms are particularly relevant in the CEE-5, 
+where household exposure to external energy price shocks 
+depends on both structural characteristics and national retail 
+pricing arrangements. Energy accounts for a larger share of 
+household expenditure in the Visegr\'ad countries than in 
+the EU-27 aggregate, while dependence on net energy imports 
+varies considerably across the region. These differences 
+are accompanied by substantial institutional heterogeneity. 
+During the energy crisis, Poland combined regulated tariffs 
+with tax relief and price freezes, Romania introduced ceilings 
+on household energy prices, and Hungary limited subsidized 
+utility tariffs to consumption below a specified threshold. 
+Czechia entered the crisis with liberalized retail contracts, 
+while Slovakia combined annual tariff regulation with a two-year household electricity supply agreement. 
+These institutional differences may explain why a common 
+increase in wholesale energy costs translated into 
+heterogeneous retail price adjustments across the region. 
+Appendix~\ref{app:calibration} provides a detailed account 
+of the national policy measures and reports the corresponding 
+country-specific calibration targets.
+
+Despite the importance of energy costs for CEE economies, 
+several macroeconomic models traditionally used in the region 
+provide a relatively limited representation of the structural 
+mechanisms underlying energy price transmission. For example, 
+the National Bank of Poland's hybrid macroeconometric model 
+NECMOD links domestic consumer energy prices to an exogenous 
+global energy price index, among other determinants 
+\citep{nbp2011necmod}. Similarly, in the SOE-PL 2009 model, 
+energy prices follow an exogenous autoregressive process 
+that affects firms' costs of using labor and capital 
+\citep{grabek2011soepl}. In the Hungarian central bank's 
+forecasting model, an oil price shock raises domestic energy 
+prices immediately and feeds into core inflation with a lag 
+\citep{bekesi2016mnb}. The Czech National Bank's updated 
+g3+ model distinguishes energy and non-energy components 
+of foreign producer prices, while domestic administered prices 
+enter as assumptions that condition the forecast 
+\citep{brazdik2025g3plus}. Although these models capture 
+several channels through which external energy price shocks 
+affect domestic inflation and economic activity, they offer 
+limited scope for addressing the specific policy questions 
+considered in this paper. In particular, evaluating alternative 
+household support measures requires distinguishing wholesale 
+energy costs from household retail prices and explicitly 
+modeling the response of household energy demand to changes 
+in retail prices and disposable income.
+
+The European Commission's QUEST III framework 
+\citep{ratto2009quest} provides a suitable starting point 
+for developing a more comprehensive representation of these 
+transmission mechanisms. Its previous applications to 
+individual EU member states demonstrate that a common 
+structural framework can accommodate country-specific 
+macroeconomic characteristics and policy arrangements 
+\citep{varga2011potential,roeger2014structural}. The framework 
+combines household heterogeneity, production and investment 
+decisions, nominal rigidities, and an explicit representation 
+of fiscal and monetary policy. These features are particularly 
+relevant for analyzing the interaction between external 
+energy price disturbances and domestic policy interventions. 
+The multisector E-QUEST model of \citet{varga2022equest} demonstrates the capacity 
+of the framework to incorporate detailed energy-related 
+mechanisms and evaluate their broader macroeconomic 
+implications. In particular, simulations of long-term 
+decarbonization policies indicate that recycling carbon tax 
+revenues through reductions in distortionary taxes or 
+subsidies for clean energy can reduce the economic costs 
+of reaching net-zero emissions.
+
+A particularly relevant methodological benchmark is the 
+energy extension of the European Commission's Global 
+Multi-Country (GM) model developed by 
+\citet{pataracchia2025quest}. The authors distinguish crude 
+oil from natural gas and explicitly account for their use 
+in production and household consumption. They estimate that 
+shocks to energy import prices contributed approximately 
+2 percentage points to euro area inflation in 2022 and 
+identify wage and domestic price rigidities as important 
+sources of inflation persistence. While their analysis 
+focuses primarily on the macroeconomic transmission of 
+commodity-specific energy shocks, some policy interventions 
+implemented during the energy crisis, including retail price 
+caps and VAT reductions, are captured indirectly through 
+observed transfers and government revenues. For CEE economies, 
+where regulated household energy prices constitute an 
+important component of national policy responses, a 
+complementary modeling approach is to represent retail 
+energy price formation explicitly.
+
+While the existing literature provides substantial evidence on 
+the macroeconomic effects of energy shocks and alternative 
+household support measures, less attention has been devoted to 
+how differences in retail energy pricing and nominal rigidities 
+shape energy shock transmission across CEE economies. We address 
+this gap by extending the QUEST III framework and estimating 
+a common structural specification separately for the CEE-5, 
+using the EU-27 aggregate as a benchmark. Our specification 
+distinguishes wholesale energy costs from household retail prices 
+through a separate retail price equation and a stochastic pricing 
+wedge, while explicitly modeling household energy demand. 
+Using the estimated model for Poland, we compare alternative 
+degrees of retail tariff smoothing and the use of targeted 
+lump-sum transfers. This approach links cross-country differences 
+in energy shock transmission to the policy trade-off between 
+protecting household purchasing power, containing inflationary 
+pressures, and preserving incentives for energy conservation.
+
+% ============================================================================
+% 3. METHODOLOGY
+% ============================================================================
+\section{Methodology}
+\label{sec:methodology}
+
+QUEST III-EN is a quarterly open-economy New Keynesian model built on QUEST III \citep{ratto2009quest}. We estimate a common real and energy block with a distinct monetary and exchange-rate closure for Slovakia. We fit the model separately for Poland, Czechia, Hungary, Slovakia, Romania, and the EU-27 aggregate. Each estimation conditions on a foreign block, so the comparison concerns how a given external shock is transmitted within each economy. The EU-27 specification serves as a benchmark. The model combines household consumption and saving decisions, production and investment by firms, domestic price and wage setting, government and monetary policy, and trade with the rest of the world. Its energy block links these decisions through the border price of imported energy, the wholesale cost paid by firms, and the retail price paid by households.
+
+\subsection{Firms}
+\label{subsec:model_equations}
+
+Domestic producers use private capital services and production labor to generate value added. Public capital raises productivity. Let $K_t$ denote installed private capital, $u_t$ its utilization rate, $L_t$ employment, $L_t^O$ overhead labor and $K_t^G$ public capital. Following the production technology in QUEST III \citep{ratto2009quest}, real value added is
+\begin{equation}
+    Y_t = (u_tK_t)^{1-\alpha_L}
+          \bigl[A_t(L_t-L_t^O)\bigr]^{\alpha_L}
+          (K_t^G)^{1-\alpha_G},
+    \label{eq:value_added_production}
+\end{equation}
+where $A_t$ is labor-augmenting productivity, $\alpha_L$ is the elasticity of value added with respect to production labor, and $1-\alpha_G$ is the public-capital elasticity. Overhead labor uses resources without entering production labor. Firms can vary utilization in the short run, while investment changes the installed capital stock over time. Investment adjustment costs $\gamma_I$ govern how quickly firms change investment, and domestic price adjustment costs $\gamma_P$ govern how quickly they reprice value added. A positive productivity innovation $\varepsilon_t^A$ raises the growth rate of labor-augmenting technology. The energy block below adds a second production stage in which value added and energy are combined into gross output.
+
+\subsection{Households}
+
+A fraction $1-s_{LC}$ of households can save and smooth consumption over time. These households choose consumption subject to their budget constraint, with an Euler equation linking expected consumption inflation and the nominal interest rate to the marginal value of consumption over time. The parameter $\sigma_C$ is the inverse intertemporal elasticity of substitution, and habit persistence $h$ makes current consumption depend on past consumption. The remaining fraction $s_{LC}$ consists of liquidity-constrained households. Their spending responds directly to current disposable labor income and transfers, after taxes and social security contributions. This distinction matters during an energy shock because a transfer can support current spending even when households have limited scope to draw on savings or borrow.
+
+Let $c_t^{LC}$ and $c_t^{NLC}$ denote consumption expenditure relative to nominal GDP, $W_t$ the wage bill on the same basis, $T_t^w$ universal transfers per unit of the wage bill, $z_t^{TR,LC}$ a targeted energy voucher directed exclusively to liquidity-constrained households (zero in steady state and in estimation, activated only in the policy counterfactual), and $T_t$ lump-sum taxes relative to GDP. Forced saving by constrained households, $F_t^{LC}$, equals the current forced-saving shock less the average of its second through seventh lags, in the same GDP units as consumption. The liquidity-constrained budget and the aggregation rule are
+\begin{align}
+    (1+t_v)(c_t^{LC}+F_t^{LC})
+        &= (1-t_{w,t}-ssc+T_t^w)W_t + z_t^{TR,LC} - T_t,\\
+    X_t^c &= s_{LC} c_t^{LC}+(1-s_{LC})c_t^{NLC},
+\end{align}
+where $t_v$, $t_{w,t}$, and $ssc$ are the consumption tax, labor income tax, and social security contribution rates. The labor income tax rate follows the schedule $t_{w,t} = t_{w,0}(1 + t_{w,1} y_t^{gap})$, where $t_{w,0}$ is its steady-state rate, $t_{w,1}$ is the labor income tax schedule coefficient, and $y_t^{gap}$ is the output gap. In the government budget constraint, the aggregate fiscal cost of the targeted voucher is $s_{LC} z_t^{TR,LC}$, so Ricardian households receive zero transfer from this instrument.
+
+\subsection{Wage Setting}
+
+Wages adjust gradually. Wage setting reflects the valuation of labor by both household groups, the tax wedge between firms' labor costs and households' take-home pay, and costs of adjusting nominal wages. The coefficient $\gamma_W$ governs nominal wage adjustment costs, while $\theta_W$ governs real wage persistence. Nominal adjustment costs introduce forward- and backward-looking terms in wage inflation. This mechanism matters for the transmission of energy prices because a rise in household prices changes real purchasing power at a given nominal wage, while higher production costs affect labor demand. Let $W_t^{n}$ be the nominal wage and $\pi_t$ domestic value-added price inflation. The link between nominal wage inflation and real wage growth is
+\begin{equation}
+    \Delta\log W_t^{n} = \pi_t + \Delta\log w_t,
+    \label{eq:nominal_real_wages}
+\end{equation}
+where $w_t$ is the wage deflated by the domestic value-added price. The purchasing power of wages in the household consumption basket also depends on the consumption deflator relative to that price.
+
+\subsection{Energy Supply, Prices, and Demand}
+
+The relative border price of imported energy, $P_t^b$, reflects the world real energy price and the real exchange rate. Let $q_t$ be the log real exchange rate in the model's convention and $z_t^w$ the log world real energy price. With $\rho_1$ and $\rho_2$ denoting the two autoregressive roots, the border price and the world price process are
+\begin{align}
+    P_t^b &= e^{q_t+z_t^w}, \label{eq:energy_border_price}\\
+    z_t^w &= (\rho_1+\rho_2)z_{t-1}^w
+               -\rho_1\rho_2 z_{t-2}^w+\varepsilon_t^w .
+    \label{eq:world_energy_price}
+\end{align}
+The external energy price shock is the innovation $\varepsilon_t^w$. Exchange-rate movements can amplify or dampen its effect on the domestic border price.
+
+Energy retailers use a fixed mix of the imported commodity and domestic gross output. The imported input has weight $\alpha^{EN}$. Their wholesale marginal cost is
+\begin{equation}
+    P_t^w = \alpha^{EN}P_t^b + (1-\alpha^{EN})P_t^z .
+    \label{eq:E5_retailer_mc}
+\end{equation}
+Gross-output producers combine value added and energy using a CES technology with elasticity $\sigma_{EN}=0.08$ and energy weight $s_E^P$. Denote the relative wholesale marginal cost of energy by $P_t^w$ and the relative price of gross output by $P_t^z$. With the price of value added normalized to one, the dual cost function and the implied firm energy expenditure relative to GDP, $X_t^{E,P}$, are
+\begin{align}
+        (P_t^z)^{1-\sigma_{EN}}
+            &= (1-s_E^P) + s_E^P(P_t^w)^{1-\sigma_{EN}}, \label{eq:E1_gross_output_price}\\
+        X_t^{E,P}
+            &= \frac{s_E^P}{1-s_E^P}(P_t^w)^{1-\sigma_{EN}} . \label{eq:firm_energy_expenditure}
+\end{align}
+The low elasticity limits substitution between value added and energy when the wholesale cost increases. Firms pay $P_t^w$ for each unit of energy.
+
+Equations~\eqref{eq:E1_gross_output_price} and \eqref{eq:E5_retailer_mc} jointly determine the wholesale cost and the price of gross output. A higher border price directly raises the wholesale cost. The resulting increase in the cost of producing domestic gross output feeds back into the wholesale cost because domestic output is also an input into energy supply.
+
+On household sales, retailers adjust $P_t^r$ gradually. Let $\pi_t^{EN}=\pi_t+\Delta\log P_t^r$ denote retail energy inflation, where $\pi_t$ is domestic value-added price inflation. All six specifications set the forward-looking weight $s_{f,EN}=1$, so expected next-quarter inflation is the reference rate. Retail pricing satisfies
+\begin{align}
+        \frac{P_t^r}{P_t^w}
+            &= 1+\zeta_t^{\eta,EN}
+               +\gamma_{PEN}\bigl[\beta(\widetilde\pi_t^{EN}-\bar{\pi})
+                                  -(\pi_t^{EN}-\bar{\pi})\bigr], \label{eq:E3_retail_price}\\
+        \widetilde\pi_t^{EN}
+            &= \mathbb E_t\pi_{t+1}^{EN}
+               . \label{eq:retail_inflation_reference}
+\end{align}
+Here $\beta$ is the discount factor, $\bar{\pi}$ is steady-state inflation, and $\gamma_{PEN}$ governs the cost of retail price adjustment. The pricing wedge captures deviations of the retail price from wholesale cost beyond those explained by gradual price adjustment. It evolves as
+\begin{equation}
+    \zeta_t^{\eta,EN}
+        = \rho_{\eta,EN}\zeta_{t-1}^{\eta,EN}+\varepsilon_t^{\eta,EN}.
+    \label{eq:retail_wedge_process}
+\end{equation}
+The innovation has standard deviation $\sigma_{\eta,EN}$. A rise in $P_t^w$ therefore reaches firms immediately while its transmission to household bills depends on retail price setting.
+
+To connect retail tariffs to household demand, let $P_t^d$ denote the relative price of the non-energy basket and $P_t^c$ the relative consumption deflator. Like the other relative prices in this section, they are measured in units of the domestic value-added price. The non-energy basket combines domestic gross output and non-energy imports. The consumption deflator is the CES price index
+\begin{equation}
+    \begin{aligned}
+        (P_t^c e^{-\zeta_t^{PC}})^{1-\sigma_{EN}}
+            &= (1-s_C^E)(P_t^d)^{1-\sigma_{EN}}
+               + s_C^E(P_t^r)^{1-\sigma_{EN}},
+    \end{aligned}
+    \label{eq:E2_cpi}
+\end{equation}
+where $s_C^E$ is the energy weight, $\sigma_{EN}$ is the calibrated substitution elasticity, and $\zeta_t^{PC}$ is a consumption-price wedge. Let $X_t^c$ be nominal household consumption expenditure relative to GDP. Household energy expenditure relative to GDP, $X_t^{E,C}$, is
+\begin{equation}
+    X_t^{E,C}
+        = s_C^E
+          \left(\frac{P_t^r e^{\zeta_t^{PC}}}{P_t^c}\right)^{1-\sigma_{EN}}
+          X_t^c.
+\end{equation}
+Dividing by $P_t^r$ gives household energy use relative to real value added. This distinction matters for interpreting the policy experiment. A higher tariff can raise the share of spending devoted to energy while reducing the quantity consumed.
+
+Retailers' margin on household sales relative to GDP is
+\begin{equation}
+    \Pi_t^E = X_t^{E,C}\left(1-\frac{P_t^w}{P_t^r}\right).
+    \label{eq:energy_retail_margin}
+\end{equation}
+It turns negative when the retail price falls below the wholesale cost. Tariff smoothing can therefore protect household purchasing power on impact while shifting part of the shock to retailers' margins. The model records this operating shortfall. A government reimbursement would require a corresponding fiscal intervention.
+Net energy imports relative to GDP are
+\begin{equation}
+    \text{EMSN}_t = \alpha^{EN} P_t^b
+        \left(\frac{X_t^{E,C}}{P_t^r}+\frac{X_t^{E,P}}{P_t^w}\right).
+\end{equation}
+The two quantities in parentheses are household and firm energy use per unit of real value added. Multiplying their sum by the imported-input weight and the border price gives the energy import bill that enters the trade balance.
+
+\subsection{Trade and the Current Account}
+
+Domestic goods and non-energy imports are imperfect substitutes, with home bias $s_H$ determining the domestic weight in non-energy absorption. Non-energy import and export volumes respond to relative prices, while the energy import bill is determined by energy use and the border price. Denote exports and non-energy imports relative to GDP by $X_t$ and $M_t$, private and public investment by $J_t$ and $J_t^g$, and government purchases by $G_t$. Let $\Pi_t^E$ and $\Pi_t^X$ denote energy retailer and exporter margins and $\zeta_t^X$ the export disturbance. The trade balance and resource constraint are
+\begin{align}
+    TB_t &= X_t-M_t-\text{EMSN}_t+\zeta_t^X,\\
+    1+\Pi_t^E+\Pi_t^X &= X_t^c+J_t+J_t^g+G_t+TB_t .
+\end{align}
+The trade balance contributes to the accumulation of net foreign assets. Outside the Slovak currency-union specification, uncovered interest parity links the domestic and foreign rates to expected nominal depreciation and a risk premium.
+
+\subsection{Fiscal and Monetary Policy}
+
+Fiscal policy affects current household income through transfers and taxes. The government finances purchases, investment, transfers, and debt service through tax revenues and borrowing. Let $B_t^g$ denote the public debt-to-GDP ratio and $\overline{B/Y}$ its target. Lump-sum taxes relative to GDP, $T_t$, respond to the lagged debt gap and to changes in debt:
+\begin{equation}
+    \Delta T_t = \phi_B(B_{t-1}^g-\overline{B/Y})+\phi_{\Delta B}\Delta B_t^g,
+    \label{eq:fiscal_debt_rule}
+\end{equation}
+where $\phi_B$ and $\phi_{\Delta B}$ measure the strength of fiscal adjustment.
+
+For the EU-27 benchmark, Poland, Czechia, Hungary and Romania, the interest-rate rule responds to consumption inflation relative to target $\pi_t^\star$ and to the level and change of the output gap $y_t^{gap}$.
+\begin{equation}
+    \begin{aligned}
+        i_t &= \rho_i i_{t-1}+(1-\rho_i)
+               \bigl[\beta^{-1}-1+\pi_t^\star
+                    +\tau_\pi(\pi_t^C-\pi_t^\star)
+                    +\tau_Y y_{t-1}^{gap}\bigr]\\
+            &\quad+\tau_{\Delta Y}\Delta y_t^{gap}+\zeta_t^i .
+    \end{aligned}
+\end{equation}
+
+For Slovakia, the currency-union closure replaces both this rule and uncovered interest parity. Let $i_t^F$ denote the foreign nominal rate, $b_t$ net foreign assets relative to GDP, and $d_t$ nominal depreciation. The two equations are
+\begin{equation}
+    i_t=i_t^F-\phi_{NFA} b_t,\qquad
+    d_t=\rho_{rp,E} d_{t-1}+\varepsilon_t^{rp,E} .
+\end{equation}
+The estimated coefficient $\phi_{NFA}$ is positive, so a net debtor pays a positive spread. Depreciation follows the exogenous premium process, with persistence $\rho_{rp,E}$ and innovation $\varepsilon_t^{rp,E}$. The real exchange rate satisfies $\Delta q_t=d_t+\pi_t^F-\pi_t$, where $\pi_t^F$ denotes foreign inflation.
+\subsection{Calibration, Estimation, and Policy Experiments}
+
+We calibrate country-specific steady-state targets from the pre-crisis data reported in Appendix~\ref{app:calibration}. Household energy spending covers electricity, gas, heating and transport fuels. Its GDP share equals its share in household consumption times the consumption-to-GDP ratio. The production calibration sets the labor elasticity and quarterly capital depreciation rate. Fiscal inputs comprise government consumption relative to GDP, the debt target relative to quarterly GDP, and effective rates for corporate profit taxes, consumption taxes, labor income taxes, and social security contributions. At steady-state normalized prices, the energy import identity implies that firms' energy expenditure share is $\text{EMSN}_{0,c}/\alpha_c^{EN}-s_{C,c}^E\overline{\text{CSN}}_c$, where $\overline{\text{CSN}}_c$ denotes the consumption-to-GDP ratio in economy $c$. Positive firm energy use requires
+\begin{equation}
+    \alpha_c^{EN} < \alpha_{\max,c}^{EN}
+           \equiv \frac{\text{EMSN}_{0,c}}
+                        {s_{C,c}^E\overline{\text{CSN}}_c}.
+    \label{eq:steadystate_energy_split}
+\end{equation}
+The upper prior bound for $\alpha_c^{EN}$ is $\min(0.50,\;\alpha_{\max,c}^{EN}-0.02)$ evaluated at the upper prior bound of the equity risk premium ($0.04$), with a uniform Beta prior standard deviation of $0.04$ across all six economies and country-specific prior means anchored to Eurostat supply-and-use tables (\texttt{naio\_10\_cp16}, 2015--2019 net intermediate consumption of energy products CPA B05--B06, C19 and D by non-energy industries: $0.250$ for EU-27, $0.127$ for PL, $0.200$ for CZ, $0.291$ for HU, $0.235$ for SK, and $0.106$ for RO). The prior bounds for non-energy home bias in Czechia, Hungary, and Slovakia accommodate their calibrated trade openness. The baseline Beta prior on consumption habit has mean 0.45 and standard deviation 0.10 in Hungary, Romania and Slovakia, and mean 0.70 and standard deviation 0.07 elsewhere.
+
+We estimate each economy on quarterly data. Table~\ref{tab:observables} in Appendix~\ref{app:calibration} lists the 21 observables, their sources and their transformations. Domestic deflators are constructed from current-price and chain-linked national accounts in the same currency. For the CEE-5, partner output and prices use bilateral trade weights averaged over 2010--2019, and the foreign short rate is the three-month euro-area rate. The EU-27 benchmark uses a trade-weighted foreign short rate. Slovakia's monetary-union specification omits the domestic interest rate, leaving 20 observables and 62 estimated quantities. The other specifications use 21 observables and 70 estimated quantities, except Romania, which estimates 69 because the quadratic capacity-utilization cost is fixed at 0.01.
+
+After the presample, the likelihood starts in 1999Q1 for the EU-27, Poland, Czechia and Hungary, in 2005Q1 for Romania, and in 2009Q1 for Slovakia. It ends in 2026Q2 in all six runs. The reference windows used to fit trends and calibration targets end in 2019Q4. During mode estimation all observations for 2020Q1--2020Q4 are coded as missing: the filter propagates the state through these quarters without a measurement update. For historical decomposition the smoother uses the available 2020 observations and conditions on data from the full sample at the estimated mode. The model allows forced-saving and labor-hoarding innovations from 2020Q1 through 2021Q4 and sets their standard deviations to zero elsewhere. The hours-per-worker shortfall is observed only within this window. Table~\ref{tab:fixed_inputs} gives the corresponding shock scales and the calibration of the world energy price process. Table~\ref{tab:effective_priors} gives the effective priors for each economy.
+
+The measurement equations map model variables to the data. The weights $\omega_M^E$ and $\omega_X^E$ map energy prices into the import and export deflators. The quarterly drift $\delta_{\pi,EN}$ links model retail energy inflation to observed HICP energy inflation. Consumption deflator inflation $\pi_t^C=\pi_t+\Delta\log P_t^c$ measures price growth for the whole consumption basket. We compute the posterior mode from the likelihood and prior and use the mode to evaluate impulse responses. The historical decomposition uses the Kalman smoother to recover the contributions of the estimated shocks conditional on the observed series. In particular, the border-price innovation and the retail-wedge innovation enter at different points in the chain from import costs to household bills.
+
+We evaluate first-quarter and subsequent responses to one country-specific standard deviation of each innovation. The monetary policy comparison uses a positive innovation $\varepsilon_t^i$ to the interest-rate rule (not applicable to Slovakia under its currency-union closure). Growth responses for output, private consumption, investment and real wages refer to quarterly log changes. We sum these responses and quarterly inflation over the first eight quarters to recover the corresponding level deviations at the end of year two. For the historical comparison, we remove the smoothed contributions of the world energy price and retail wedge shocks while retaining all other shocks. Summing quarterly contributions over four quarters gives their contribution to year-on-year inflation or growth. Cumulating real consumption growth along each path gives two consumption indices with a common base, from which we calculate the percentage gap.
+
+To examine how tariff smoothing and income support affect household consumption and energy use after a rise in world energy prices, we simulate four policy scenarios in the estimated model for Poland. Each scenario starts with the same upward world energy price innovation of $0.20$ log points. Three scenarios vary the retail tariff adjustment cost $\gamma_{PEN}$ while providing no transfer: strong smoothing (A), the estimated Polish pricing rule (B), and flexible pricing (C). Even under strong smoothing, the retail tariff can rise. The fourth scenario (D) retains the pricing rule from C and adds a lump-sum voucher $z_t^{TR,LC}$ for liquidity-constrained households. Comparing C and D therefore isolates the effect of income support under the same tariff rule. On impact, each eligible household receives $0.1125\%$ of annual GDP per capita, giving an aggregate fiscal cost of $0.041\%$ of annual GDP. The cumulative cost over 40 quarters is $0.180\%$ of annual GDP.
+
+The experiment tracks household energy use per unit of real GDP, $X_t^{E,C}/P_t^r$. To first order, its log response equals the change in the energy expenditure share divided by its steady-state value, less the log response of the relative retail price. We cumulate consumption growth responses to obtain level responses for liquidity-constrained households and for the economy as a whole.
+
+% ============================================================================
+% 4. EMPIRICAL RESULTS ACROSS CEE-5 AND EU-27
+% ============================================================================
+\section{Results}
+\label{sec:results}
+
+This section presents the results for the transmission of energy price shocks in the CEE-5 and examines how the choice between tariff smoothing and income support affects households in Poland. We begin by comparing the estimated determinants of wholesale costs and retail price adjustment across the CEE-5, using the EU-27 as a benchmark. Impulse responses then trace how a rise in the world energy price affects household prices, economic activity and the trade balance. To place these responses in the context of the European energy crisis, we use a historical decomposition to assess how world energy price shocks and domestic retail pricing shocks contributed to inflation and output growth. Finally, a policy experiment for Poland compares tariff smoothing with targeted transfers and examines how each affects household purchasing power, energy use per unit of real GDP and retailer margins.
+
+\subsection{From Border Energy Prices to Firm Costs, Retailer Margins and Household Bills}
+\label{subsec:cee_estimates}
+
+An unexpected rise in the world real energy price ($\varepsilon_t^w>0$) reaches the domestic market through the import price, with the exchange rate affecting the size of the increase in domestic currency. Firms pay the resulting wholesale energy cost. Households buy energy at a retail tariff, so the same increase in procurement costs can reach their bills later. During that interval, retailers earn a smaller margin on household sales. Two parameters govern this sequence.
+
+The imported commodity share, $\alpha^{EN}$, measures the direct exposure of wholesale costs to the border price. At normalized steady-state prices, a share of $0.30$ means that a $1\%$ rise in the domestic-currency border price raises wholesale marginal cost by $0.30\%$ if domestic input prices stay constant (equation~\eqref{eq:E5_retailer_mc}). The tariff adjustment cost, $\gamma_{PEN}$, governs how quickly that increase reaches households. A value close to zero allows prompt repricing, while a higher value spreads the adjustment over several quarters.
+
+A second shock enters at the point where retailers set the household tariff. Conditional on wholesale costs and the model's tariff adjustment mechanism, a positive retail pricing innovation ($\varepsilon_t^{\eta,EN}>0$) puts upward pressure on the tariff relative to wholesale cost. A negative innovation puts downward pressure on it (equation~\eqref{eq:E3_retail_price}). An unexpected change in an administered tariff is one possible source of such a movement. Section~\ref{subsec:cee_historical_decomp} compares the timing of these innovations with documented changes in household energy bills. Table~\ref{tab:table1_posterior_modes} reports the typical size of a new innovation, $\sigma_{\eta,EN}$, and the fraction of its effect on the wedge that carries into the next quarter, $\rho_{\eta,EN}$, alongside the two pass-through parameters.
+
+\input{../tables_charts/generated/tables/table1_posterior_modes.tex}
+
+At the wholesale stage, the estimated imported commodity share ranges from $13.7\%$ in Slovakia, $14.1\%$ in Czechia, and $14.4\%$ in Poland to $16.0\%$ in Romania and $27.6\%$ in Hungary. The EU-27 estimate is $26.3\%$.
+
+At the retail stage, the modes of $\gamma_{PEN}$ range from $0.22$ in Czechia and $0.42$ in Slovakia to $0.94$ in Poland and $1.10$ in Hungary. The Romanian mode is $0.65$ and the EU-27 mode is $0.82$. The local standard errors in Czechia ($1.43$) and Slovakia ($2.83$) limit the precision of the ranking. Market arrangements provide context for these estimates. In Czechia, the October 2021 exit of Bohemia Energy shifted former customers to suppliers of last resort before national caps were introduced in 2023 \citep{erucz2021report}. In Hungary, longstanding utility price caps (\emph{rezsics\"okkent\'es}) and the August 2022 threshold scheme shielded inframarginal consumption \citep{imf2023hungaryselected}. In Slovakia, annual tariff setting combined with the fixed commodity price for household supply in 2023--2024 spread repricing over multiple quarters \citep[pp.~28--29]{sav2023energypricing}.
+
+The estimated standard deviation of the retail wedge innovation ranges from $0.021$ in the EU-27 and $0.024$ in Poland to $0.049$ in Hungary. The mode of wedge persistence ranges from $0.792$ in Romania to $0.972$ in Poland, against a common prior mean of $0.85$.
+
+Table~\ref{tab:prior_posterior} reports the other parameter estimates. The following section traces the responses to a one-standard-deviation world energy price innovation in each economy.
+
+\subsection{Dynamic Responses to Energy Price Shocks}
+\label{subsec:cee_irf}
+
+A rise in the price of imported energy can weaken household purchasing power even when retail tariffs adjust slowly. Firms face higher input costs, and the economy pays more for its energy imports. We trace how quickly these costs reach household prices, how far consumption and investment fall, and whether domestic inflation remains elevated once the initial rise in retail energy inflation subsides.
+
+We apply a positive world energy price innovation of one model standard deviation in each economy, holding all other innovations at zero. The innovation standard deviations span a narrow range ($\sigma_w=0.086$--$0.093$ log points), so the shock sizes are similar across economies. The responses retain this modest difference in scale. Figure~\ref{fig:cee_irf_comparison} traces the responses of prices, activity, the policy rate and the trade balance over 20 quarters.
+
+\noindent\begin{minipage}{\linewidth}
+    \centering
+    \includegraphics[width=0.99\textwidth]{CEE_F1_energy_irf_comparison.pdf}
+    \captionof{figure}{Transmission of a world energy price shock in the EU-27 and CEE-5}
+    \label{fig:cee_irf_comparison}
+    \par\smallskip{\normalsize\raggedright\emph{Notes.} Each economy receives a positive innovation of one model standard deviation. Quarter 1 is the impact quarter. Panels (a)--(d) show quarterly inflation and growth responses in percentage points, (e) the annualized policy rate response in percentage points and (f) the trade balance response in percentage points of GDP.\par}
+\end{minipage}\par
+
+Table~\ref{tab:cee_irf_audit} reports the impact response. Table~\ref{tab:cee_irf_audit_q8} cumulates the quarterly responses over two years and uses a monetary tightening of one country-specific standard deviation as a benchmark for the scale of the activity losses.
+
+\input{../tables_charts/generated/tables/table2_irf_impact_q1.tex}
+
+Real consumption, GDP, and private investment growth fall on impact in all six economies. Among the CEE-5, the largest initial declines in consumption and investment growth are in Hungary ($0.24$ and $0.27$ percentage points), while Slovakia has the largest initial fall in GDP growth ($0.24$ points) and the largest trade balance deterioration ($0.35$ points of GDP).
+
+\input{../tables_charts/generated/tables/table3_irf_cumulative_q8.tex}
+
+By the end of year two, real GDP is below baseline throughout the sample. The largest declines among the CEE-5 are in Slovakia ($0.44\%$) and Czechia ($0.13\%$). Over the eight quarters, the trade balance averages $0.41$ percentage points of GDP below baseline in Slovakia and $0.26$ points below baseline in Czechia.
+
+Consumption falls more than investment over two years in each economy. The consumption loss ranges from $0.13\%$ in Poland to $0.51\%$ in Hungary. Relative to the monetary benchmark in Table~\ref{tab:cee_irf_audit_q8}, the energy-induced consumption loss is $1.66$ times as large in Poland, $1.93$ times in Czechia, and $9.75$ times in Hungary.
+
+Retail energy inflation and consumption deflator inflation rise in each economy on impact. Among the CEE-5, the retail energy price level is still $1.23$--$2.39\%$ above baseline at the end of year two, and the consumption deflator is $0.11$--$0.44\%$ above baseline.
+
+The GDP deflator ends the second year above baseline in Czechia, the EU-27, and Slovakia, and below baseline in Poland, Romania, and Hungary.
+
+\subsection{Energy Shocks during the European Energy Crisis}
+\label{subsec:cee_historical_decomp}
+
+The largest upward surprise in the world real energy price during 2021--2023 occurred in 2021Q1. It amounted to $2.32$--$2.61$ standard deviations across the CEE-5 and $2.25$ in the EU-27 model. A second increase of comparable size followed in 2022Q1 ($2.19$--$2.45$ standard deviations in the CEE-5). We measure each surprise by dividing the smoothed quarterly innovation in the world energy price equation by the innovation standard deviation used in the corresponding model (approximately $0.086$--$0.093$ log points). This puts the historical shocks on the scale of the impulse experiment in Section~\ref{subsec:cee_irf}. The dates refer to unexpected changes conditional on the preceding price path, so the largest positive innovation can precede the peak in the price level.
+
+Positive external price surprises occurred in seven consecutive quarters, from 2021Q1 through 2022Q3. The sign reversed in 2022Q4 and remained negative through 2023Q2, when the downward surprise ranged from $-1.62$ standard deviations in Czechia to $-1.47$ in Poland. Against this broadly shared sequence of external shocks, Figure~\ref{fig:cee_three_tier} shows how far wholesale costs and household tariffs moved from their respective pre-crisis averages. In Slovakia in 2022Q3, wholesale costs were about $0.10$ log points above their pre-crisis average and retail tariffs about $0.07$ log points above theirs. The retailer margin was $0.24$ percentage points of GDP below its pre-crisis average. Hungary also recorded a smaller rise in retail tariffs than in wholesale costs and a below-average margin. Over 2023--2025, the retailer margin averaged 0.8 percentage points of GDP above its 2018--2019 mean in Poland and 1.1 points above its corresponding mean in Czechia. These paths reflect all shocks recovered by the smoother. Table~\ref{tab:cee_energy_contributions} and Figure~\ref{fig:cee_historical_contributions} isolate the combined contributions of the world energy price and domestic retail pricing shocks to inflation and activity.
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.99\textwidth]{CEE_F2_three_tier_prices_and_margins.pdf}
+    \caption{Border prices, wholesale costs, household tariffs and retailer margins, 2018Q1--2025Q4}
+    \label{fig:cee_three_tier}
+    \par\smallskip{\normalsize\raggedright\emph{Notes.} Lines show smoothed log prices relative to the GDP deflator, multiplied by 100 (left axis). Bars show the retailer margin in percentage points of GDP (right axis). Each series is centered on its own 2018--2019 mean. The model-implied margin includes taxes and network charges embedded in the household tariff.\par}
+\end{figure}
+
+\input{../tables_charts/generated/tables/table4_energy_contributions.tex}
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.99\textwidth]{CEE_F3_historical_energy_contributions.pdf}
+    \caption{Historical contributions of energy shocks to inflation, output growth and household consumption}
+    \label{fig:cee_historical_contributions}
+    \par\smallskip{\normalsize\raggedright\emph{Notes.} Panels (a) and (b) show Q4-on-Q4 contributions in percentage points for 2020--2025. Panels (c) and (d) compare quarterly smoothed paths with paths excluding both energy shocks over 2019--2025. Panel (c) shows the difference in four-quarter consumption inflation in percentage points. Panel (d) gives the percentage difference in real consumption levels relative to the counterfactual. Negative values indicate lower consumption.\par}
+\end{figure}
+
+Table~\ref{tab:energy_split} separates the two energy shocks. In Czechia in 2022, the world price shock added $1.35$ percentage points to consumption inflation and the retail wedge added $0.47$. In 2023 the world price shock subtracted $1.01$ points while the retail wedge added $2.90$, leaving a combined contribution of $1.90$ points using unrounded values. In Slovakia in 2023, the wedge added $0.31$ points while world price shocks subtracted $1.13$ points.
+
+\input{../tables_charts/generated/tables/energy_split.tex}
+
+Table~\ref{tab:wedge_events} compares quarterly retail pricing surprises with independently dated changes in household bills. In Czechia the wedge turned negative during both the VAT waiver and the savings tariff, and positive when each expired. The largest surprise ($+7.18\sigma$) occurred in 2023Q1. The Czech Statistical Office reports that electricity prices rose 139.8\% from December to January; its calculation excluding the savings tariff and the renewable-energy charge waiver gives a 21.3\% increase.\footnote{\href{https://csu.gov.cz/note-to-consumer-prices-of-energy-january-2023}{Czech Statistical Office, Note to consumer prices of energy, January 2023}.} This monthly electricity index provides an external check on the timing and direction of the quarterly model innovation.
+
+Hungary's largest surprise was negative, in 2022Q1 ($-3.39\sigma$), when the HUF~480/liter cap on motor fuels (in force since November 15, 2021 and given statutory basis from January 1, 2022) insulated pump prices from the surge in world energy costs: Hungarian motor-fuel HICP (COICOP 07.2.2) changed by $+1.1\%$, $+0.5\%$, $0.0\%$, $0.0\%$, and $0.0\%$ month-on-month from January through May 2022, compared with $+27.8\%$ in Poland in March 2022 (Eurostat \texttt{prc\_hicp\_mmor}). Hungary's subsequent positive 2022Q3 surprise ($+2.82\sigma$) coincided with the higher administered rate on above-threshold utility use. Poland's largest surprise occurred in 2022Q2 ($+4.88\sigma$), coinciding with Poland's embargo on Russian coal taking effect on April 16, 2022: solid fuels (COICOP 04.5.4), which enter observed HICP energy, rose by 9.7\%, 14.2\%, and 10.4\% month-on-month in April, May, and June 2022, respectively (Eurostat \texttt{prc\_hicp\_mmor}). Poland's subsequent positive 2023Q1 surprise ($+2.72\sigma$) coincided with VAT returning to 23\% as the electricity price freeze took effect. In Romania, the largest surprise occurred in 2022Q2 ($+4.23\sigma$), when consumption-band electricity ceilings took effect on April 1, leaving higher-use households above 300~kWh per month without a cap. Slovakia's largest surprise occurred earlier, in 2021Q1 ($-3.78\sigma$), prior to the crisis-era measures in the policy chronology, when annual regulated tariffs still reset under the pre-crisis formula based on first-half 2020 wholesale prices. The wedge can capture tax changes, price caps, trade restrictions, and other departures from the estimated pricing rule; the event comparison does not identify the effect of an individual measure.
+
+\input{../tables_charts/generated/tables/retail_wedge_events.tex}
+
+Appendix~\ref{app:full_decomposition} reports the full decomposition and checks sensitivity to the initial state in Romania. The inflation contribution of the two energy shocks peaked in 2021 in Poland ($1.07$ points) and Romania ($1.33$ points), in 2022 in Slovakia ($1.50$ points) and the EU-27 ($2.14$ points), and in 2023 in Czechia ($1.90$ points).
+
+Slovakia experienced the largest growth shortfall attributable to energy shocks, with contributions of $-1.73$ points in 2021 and $-1.71$ points in 2022. Figure~\ref{fig:cee_historical_contributions} compares real private consumption with the path that sets both energy shocks to zero. In 2023Q4 consumption was below that path by $0.91\%$ in Czechia, $0.58\%$ in Poland, $0.50\%$ in Hungary and the EU-27, and $0.23\%$ in Slovakia. Romania was $0.03\%$ above its counterfactual path.
+
+\subsection{Tariff Smoothing and Household Income Support in Poland}
+\label{subsec:policy_counterfactual}
+
+We hold the estimated Polish economy fixed and apply an identical $+0.20$ log-point world energy price innovation ($\approx 2.19$ Polish standard deviations) across four policy regimes, following \citet{auclert2023managing}, \citet{gustafsson2025macroeconomic}, and \citet{herz2026preisdeckel}. The world real energy price peaks at $0.23847$ log points above baseline in Q2.
+
+The reference case (B) retains the Polish estimate of $\gamma_{PEN}=0.94$. Regime C uses the Czech estimate ($0.22$). Regime A sets $\gamma_{PEN}=25$ to illustrate strong smoothing. It reduces the initial tariff increase by about three quarters relative to C. Regime D adds a voucher to C for the $36.46\%$ of households with liquidity constraints. Each eligible household receives $0.1125\%$ of annual GDP per capita on impact. The payment carries over at a quarterly rate of $0.772$, giving an aggregate cost of $0.041\%$ of annual GDP on impact and $0.180\%$ of annual GDP summed over 40 quarters.
+
+The Lucas critique applies to this comparison: $\gamma_{PEN}$ summarizes pricing behavior under the observed policy regime, and varying it alone holds other behavioral parameters fixed even though households and retailers may adjust their behavior under a new rule.
+
+\input{../tables_charts/generated/tables/table5_policy_counterfactual.tex}
+
+Varying the Polish estimate of $\gamma_{PEN}$ by two local standard errors in either direction gives initial tariff increases between $1.77\%$ and $2.82\%$, spanning the $2.69\%$ response in C. The ranking of B and C for this outcome is sensitive to the Polish adjustment cost. Table~\ref{tab:policy_sensitivity} reports these simulations. The intermediate values $2$, $5$, and $10$ yield initial tariff increases of $1.70\%$, $1.24\%$, and $0.94\%$, respectively. The first-year margin shortfall widens at each step as the tariff response falls (Table~\ref{tab:policy_tariff_grid}).
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.99\textwidth]{CEE_F4_policy_counterfactual_tariff_vs_transfers.pdf}
+    \caption{Adjustment to a world energy price increase under four Polish policy regimes}
+    \label{fig:policy_counterfactual}
+    \par\smallskip{\normalsize\raggedright\emph{Notes.} Each regime faces the same $+0.20$ log-point world energy price innovation. Regimes A, B and C impose strong, estimated Polish and flexible tariff adjustment, respectively. D adds a transfer to liquidity-constrained households under C. Retail prices and consumption levels are percentage deviations from baseline. Margins are quarterly responses in percentage points of GDP, inflation is the annualized consumption deflator response in percentage points, and energy use is measured per unit of real GDP.\par}
+\end{figure}
+
+The household tariff rises by $2.09\%$ in B, $2.69\%$ in C, and $0.62\%$ in A (Table~\ref{tab:policy_counterfactual}). Under A, the first-year margin shortfall is $0.14$ percentage points of annual GDP, compared with $0.01$ under C. Initial annualized consumption inflation is $0.57$ percentage points above baseline under A and $1.34$ points above baseline under C.
+
+Adding the voucher raises the initial consumption response of liquidity-constrained households from $-0.50\%$ in C to $+0.53\%$ in D and raises initial annualized inflation by $0.15$ percentage points. In Q1 the fall in household energy intensity is $77\%$ smaller and the fall in total household energy use is $64\%$ smaller in D than in C. In the Q1--Q20 average, D retains $89\%$ of the decline in total household energy use under C.
+
+Over Q1--Q20, adding the voucher under flexible pricing reduces the average loss in aggregate consumption from $0.25\%$ in C to $0.21\%$ in D (compared with $0.22\%$ under strong smoothing in A), and lowers the average loss for liquidity-constrained households from $0.57\%$ in C to $0.35\%$ in D (compared with $0.50\%$ in A). Their consumption trough is cushioned from $-0.73\%$ in Q4 under C to $-0.52\%$ in Q11 under D (and $-0.59\%$ in Q6 under A).
+
+At substitution elasticities of $0.04$, $0.08$, and $0.16$, the voucher reduces the initial fall in total household energy use relative to C. The sign of the initial energy intensity response in D depends on the elasticity: energy intensity rises by $0.049\%$ at $0.04$ and falls at the two higher values. Average energy intensity in D over Q1--Q20 is below baseline at all three elasticities (Table~\ref{tab:policy_elasticity}).
+
+Over 40 quarters, the cumulative retailer margin shortfall reaches $0.22$ percentage points of annual GDP in A, $0.03$ in B, and $0.01$ in D. By Q40 public debt is $0.19$ percentage points of annual GDP higher in D than in C. Retailer margin losses accrue to suppliers, while transfers enter the government budget. The scenarios compare these burdens at the specified policy settings without imposing an equal fiscal cost.
+
+% ============================================================================
+% 5. CONCLUSION AND POLICY IMPLICATIONS
+% ============================================================================
+\section{Conclusion and Policy Implications}
+\label{sec:policy}
+
+This paper extends the European Commission's QUEST III framework by developing QUEST III-EN, which explicitly distinguishes between imported energy prices at the border, wholesale energy costs faced by firms, and household retail tariffs. We estimate the model separately for Poland, Czechia, Hungary, Slovakia, and Romania, using the EU-27 aggregate as a benchmark, with data extending through 2026Q2. Our findings reveal substantial structural heterogeneity across Central and Eastern Europe in both exposure to external energy price shocks and the mechanisms governing their transmission to households. Differences in the estimated parameters governing wholesale energy costs and retail tariff adjustment suggest that national energy market structures and regulatory arrangements play an important role in shaping macroeconomic adjustment, although estimation uncertainty warrants caution when interpreting precise cross-country rankings.
+
+Impulse response analysis shows that external energy price shocks impose persistent real economic costs, even when retail tariffs adjust gradually. Across all economies considered, real GDP and private consumption remain below their respective baselines two years after the initial shock, with consumption experiencing a more pronounced decline than investment. Moreover, the medium-term consumption losses associated with external energy shocks substantially exceed those following domestic monetary tightening in inflation-targeting economies when shocks are normalized to one standard deviation. Slovakia experiences the largest GDP loss and trade balance deterioration, suggesting that monetary and exchange-rate arrangements may also influence the transmission of external energy shocks. Historical shock decompositions further indicate that the inflationary surge of 2021--2023 reflected the interaction between persistent external energy price pressures and domestic retail pricing mechanisms. The timing of the largest estimated retail pricing shocks closely coincides with major national policy interventions, including price caps, temporary tax reductions, consumption-based price ceilings, and their subsequent withdrawal.
+
+The counterfactual analysis for Poland highlights the central policy trade-off between retail tariff smoothing and targeted income support. Strong tariff smoothing substantially mitigates immediate inflationary pressures, reducing the initial retail tariff increase from approximately $2.7\%$ under flexible pricing to $0.6\%$. However, rather than eliminating the underlying economic costs, this approach shifts a substantial share of the adjustment burden onto energy suppliers, compressing their margins and creating potential quasi-fiscal liabilities. By contrast, combining flexible retail pricing with targeted lump-sum transfers provides more effective medium-term protection for liquidity-constrained households. Under flexible pricing, adding the targeted transfer reduces their average five-year consumption loss from $0.57\%$ to $0.35\%$ (compared with $0.50\%$ under strong tariff smoothing), while preserving nearly $90\%$ of the medium-term reduction in household energy use achieved under flexible pricing without transfers. Although targeted support entails additional fiscal expenditure and moderately higher inflation, it offers a more favorable balance between household protection and incentives for energy conservation.
+
+Three policy implications emerge from these findings. First, blanket tariff freezes and strong price smoothing redistribute rather than eliminate the economic costs of external energy shocks. Governments relying on such measures should explicitly incorporate supplier compensation and associated quasi-fiscal risks into their budgetary planning. Gradual exit strategies are also necessary to mitigate renewed inflationary pressures following the withdrawal of temporary support measures. Second, targeted income transfers combined with flexible retail pricing offer a more effective medium-term balance between protecting vulnerable households and maintaining incentives for energy conservation. Their effectiveness, however, depends on the ability of governments to direct support toward liquidity-constrained households rather than distribute it universally. Third, the design of retail tariffs matters. Threshold-based pricing schemes, under which marginal consumption above a predetermined allowance is subject to higher prices, may preserve stronger conservation incentives than uniform price caps. Effective energy poverty alleviation therefore requires sufficiently granular administrative data on household income, energy requirements, and financial vulnerability.
+
+Two limitations qualify these findings and suggest directions for further research. First, the counterfactual policy simulations remain subject to the Lucas critique, as changes in retail tariff adjustment mechanisms are evaluated while holding other behavioral parameters constant. Sensitivity analysis also indicates that the short-term response of household energy intensity to targeted transfers depends on the assumed elasticity of substitution. Second, the model represents household energy consumption as a single composite basket rather than explicitly distinguishing between electricity, natural gas, motor fuels, and solid fuels. As demonstrated by several national policy interventions during the European energy crisis, commodity-specific measures can substantially influence aggregate retail energy inflation. Extending the framework to incorporate multiple energy commodities and nonlinear, consumption-dependent retail tariffs would enable a more comprehensive assessment of alternative energy policy instruments.
+
+\section*{CRediT authorship contribution statement}
+\textbf{Jakub Rybacki:} Conceptualization, Methodology, Software, Data curation, Formal analysis, Visualization, Writing -- original draft, Writing -- review \& editing.
+\textbf{Mateusz Mierzejewski:} Conceptualization, Methodology, Formal analysis, Investigation, Writing -- original draft, Writing -- review \& editing.
+
+\section*{Declaration of competing interest}
+The authors declare that they have no known competing financial interests or personal relationships that could have appeared to influence the work reported in this paper.
+
+\section*{Declaration of generative AI and AI-assisted technologies in the manuscript preparation process}
+During the preparation of this work, the authors used Antigravity and Codex to support the coding process, Claude Code to audit manuscript consistency during writing, and GPT Work for language editing and proofreading. After using these tools, the authors reviewed and edited the content as needed and take full responsibility for the content of the published article.
+
+\section*{Data availability}
+All underlying macroeconomic, fiscal, price, and trade series are publicly available from Eurostat, the OECD, and the BIS, as documented in Appendix~\ref{app:data_inputs}. Replication code and processed datasets are available from the authors upon request.
+
+% ============================================================================
+% REFERENCES
+% ============================================================================
+\bibliographystyle{apalike}
+\bibliography{references}
+
+\clearpage
+\appendix
+\section{Country Calibrations and Retail Energy Policy Measures}
+\label{app:calibration}
+\renewcommand{\thetable}{\thesection.\arabic{table}}
+\renewcommand{\theHtable}{appendix.\thesection.\arabic{table}}
+\setcounter{table}{0}
+
+Table~\ref{tab:cee_structural_calibration} reports the structural targets. The reference period ends in 2019Q4 for all economies and begins in 1999Q1 for the EU-27, Poland, Czechia and Hungary, in 2005Q1 for Romania, and in 2009Q1 for Slovakia. Household energy expenditure includes electricity, gas, and heating (COICOP 04.5) and liquid transport fuels (COICOP 07.2.2). Energy accounts for 10.1--11.7\% of household consumption in Poland, Czechia, Hungary, and Slovakia, compared with 7.15\% in the EU-27 and 6.46\% in Romania. Net energy imports amount to 3.08\% of GDP in Slovakia and 3.68\% in Hungary, compared with 2.43\% in Czechia, 2.00\% in Poland, 2.36\% in the EU-27, and 1.30\% in Romania.
+
+\input{../tables_charts/generated/tables/tableA1_structural_calibration.tex}
+
+\paragraph{Poland.}
+From February through December 2022, VAT was 0\% on gas, 5\% on electricity and district heat, and 8\% on motor fuels. All returned to 23\% on 1 January 2023. On 16 April 2022, Poland's embargo on Russian coal took effect; monthly HICP inflation for solid fuels (COICOP 04.5.4, Eurostat \texttt{prc\_hicp\_mmor}) reached 9.7\% in April, 14.2\% in May, and 10.4\% in June 2022. In 2023 households paid the electricity tariffs in force on 1 January 2022 up to annual limits initially set at 2~MWh for most households, 2.6~MWh for households with a disabled member and 3~MWh for eligible farming households and Large Family Card holders. The August amendment raised these limits to 3, 3.6 and 4~MWh respectively for 2023. Above the applicable limit, the commodity price was capped at PLN~693/MWh before taxes. The gas commodity price for protected customers was capped at PLN~200.17/MWh before taxes throughout 2023, irrespective of consumption. The COVID-19 Countermeasures Fund provided the settlement administrator with the money to pay electricity compensation. The Price Difference Payment Fund collected levies and transferred proceeds to the COVID-19 fund. Contributors included electricity generators, electricity traders and natural gas producers.\footnote{See the \href{https://eli.gov.pl/api/acts/DU/2022/2127/text.html}{Act of 7 October 2022, Art.~26}, the \href{https://eli.gov.pl/api/acts/DU/2022/2243/text.html}{Act of 27 October 2022, Arts.~17(2) and 24(4)}, and the Acts of 15 December 2022 and 16 August 2023 (items 2687 and 1785 respectively). See also \href{https://www.ure.gov.pl/pl/urzad/informacje-ogolne/aktualnosci/10988,dok.html}{URE on the role of Zarz\k{a}dca Rozlicze\'n and the fund's contributors}.}
+
+\paragraph{Romania.}
+Emergency Ordinance (OUG) 118/2021 initially provided bill compensation. Law 259/2021 added household ceilings from 1 November 2021 of RON~1.00/kWh for electricity and RON~0.37/kWh for gas, including VAT. OUG 3/2022 lowered these to 0.80 and 0.31 respectively from 1 February 2022. From 1 April, OUG 27/2022 retained the gas ceiling and based electricity eligibility on average monthly use at the supply point in 2021. Households averaging up to 100~kWh qualified for RON~0.68/kWh and those above 100 through 300~kWh for RON~0.80/kWh. Higher-use households had no electricity ceiling under this schedule. From September, OUG 119/2022 limited the quantity billed at 0.80 to 255~kWh per month. From January 2023, under the ordinary household schedule in Law 357/2022, the portion above 255 through 300~kWh cost at most RON~1.30/kWh. If monthly use exceeded 300~kWh, the 1.30 ceiling applied to the entire month's use. Special rules covered specified vulnerable groups. The state budget financed supplier compensation and initially received the 80\% tax on eligible generators' additional revenue above RON~450/MWh. From September 2022, contributions to the Energy Transition Fund helped finance compensation.\footnote{See \href{https://www.electricafurnizare.ro/app/uploads/2019/06/Legea-259-2021.pdf}{Law 259/2021}, \href{https://www.electrificarecfr.ro/wp-content/uploads/2024/12/Ordonanta-de-urgenta-nr-3-din-2022-pentru-modificarea-si-completarea-Ord.pdf}{OUG 3/2022}, \href{https://www.sportdolj.ro/wp-content/uploads/2022/12/Legea-357_2022.pdf}{Law 357/2022}, \href{https://www.electricafurnizare.ro/app/uploads/2025/05/ordonanta-urgenta-27-2022-m-of-274-din-22-mar-2022.pdf}{OUG 27/2022 as originally published}, \href{https://www.senat.ro/legis/PDF/2022/22L548OG.pdf}{OUG 119/2022} and the \href{https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62023CJ0391}{Court of Justice's account of the original levy}.}
+
+\paragraph{Hungary.}
+The household utility price reductions introduced in 2013 continued during the crisis. From 1 August 2022, Decree 259/2022 set annual subsidized allowances per metering point of 2,523~kWh for electricity and 59,132~MJ for gas. Decree 324/2022 subsequently raised the gas allowance to 63,645~MJ (approximately 1,729~m$^3$). Above the electricity allowance, A1 and A2 customers paid HUF~70.104/kWh including VAT and network charges.\footnote{See \href{https://njt.jog.gov.hu/jogszabaly/2022-259-20-22}{Government Decree 259/2022}, \href{https://njt.hu/jogszabaly/2022-324-20-22}{amending Decree 324/2022} and \href{https://njt.jog.gov.hu/jogszabaly/2022-7-20-5Z}{MEKH Decree 7/2022}.} A separate measure capped standard petrol and diesel at HUF~480/liter from 15 November 2021. Act CXXX of 2021 provided the statutory basis from 1 January 2022. From 30 July 2022, eligibility for ordinary vehicles depended on whether the vehicle registration named a natural person as operator. Taxis also qualified, and an existing exception covered agricultural machinery. The cap ended on 6 December 2022.\footnote{See \href{https://njt.jog.gov.hu/jogszabaly/2021-624-20-22}{Decree 624/2021}, \href{https://njt.jog.gov.hu/jogszabaly/2021-130-00-00}{Act CXXX of 2021}, \href{https://njt.jog.gov.hu/jogszabaly/2022-278-20-22}{Decree 278/2022} and \href{https://njt.jog.gov.hu/jogszabaly/2022-494-20-22}{Decree 494/2022}.}
+\paragraph{Czechia.}
+On 13 October 2021, the Bohemia Energy group announced its exit, affecting about 900,000 electricity and gas customers. Suppliers of last resort took over supply. On 9 August 2022 the regulator amended its electricity and gas pricing decisions.\footnote{See the regulator's decisions \href{https://eru.gov.cz/energeticky-regulacni-vestnik-82022}{6/2022 (electricity)} and \href{https://eru.gov.cz/energeticky-regulacni-vestnik-92022}{7/2022 (gas)}.} The statistical office treated the November--December 2021 VAT waiver on electricity and gas as a reduction from 21\% to zero. In October--December 2022 it recorded the savings tariff (a credit of CZK~3,500 or 2,000 per eligible supply point, depending on the distribution tariff) as a reduction in electricity prices. The waiver of the renewable-energy support charge began in October 2022. From January 2023, Decree 298/2022 capped household commodity prices at CZK~5,000/MWh for electricity and CZK~2,500/MWh for gas, excluding VAT, energy taxes and network charges. The fixed supplier charge was capped separately at CZK~130 per supply point per month before VAT.\footnote{See \citealp{erucz2021report}, the Czech Statistical Office's notes for \href{https://csu.gov.cz/note-to-consumer-prices-of-energy-november-2021}{November 2021} and \href{https://csu.gov.cz/note-to-consumer-prices-of-energy-october-2022}{October 2022}, and the \href{https://mf.gov.cz/cs/kontrola-a-regulace/cenova-regulace-a-kontrola/vyvoj-cenove-regulace-v-jednotlivych-odv}{Finance Ministry's review of price regulation}.}
+
+\paragraph{Slovakia.}
+The pre-crisis annual tariff formula used the average of daily PXE electricity prices from 1 January through 30 June of the preceding year \citep[pp.~28--29]{sav2023energypricing}. On 16 February 2022 the economy and finance ministries and Slovak Power Holding signed a non-binding memorandum. It envisaged 6.15~TWh per year in 2023 and 2024 for households and other vulnerable customers, including about 5.6~TWh for households. Government Resolution 722/2022 subsequently instructed the economy minister to secure baseload purchases at EUR~61.2077/MWh for 2023. The regulator reports the same commodity price for household supply in 2024.\footnote{See the \href{https://www.mfsr.sk/files/sk/media/tlacove-spravy/domacnosti-usetria-elektrine-1-miliardu-eur/memorandum-porozumeni.pdf}{memorandum, Arts.~1 and 3.1}, \href{https://rokovania.gov.sk/download.dat?id=7F691991ECF6445AAD2615187D6BC8F2-2E4474759A7689761D30E53DB9AC0AAF}{Resolution 722/2022, point C.2}, and the \href{https://www.urso.gov.sk/data/att/9fd/3627.f210a4.pdf}{regulator's February 2024 bulletin, p.~3}.}
+
+For 2023 the regulator estimated an average final household electricity price of EUR~194.94/MWh including VAT under the government measures, compared with EUR~261.08/MWh under its price decisions and EUR~189.89/MWh in 2022. Both 2023 estimates include the same retail supply component of EUR~83.83/MWh. The measures reduced distribution and transmission charges including losses by EUR~41.70/MWh, the system operation tariff by EUR~9.58/MWh and the system services tariff by EUR~3.83/MWh, all before VAT. Decree 465/2022 held the tariffs for distribution losses, system operation and system services at their 2022 levels. For household gas, Decree 19/2023 set the maximum 2023 unit rate at 1.15 times the regulator-approved maximum rate for 2022 in bands D1--D6 or the supplier's 2022 price-list rate in D7--D8. The 31 December 2022 reference in Decree 465/2022 applied to selected vulnerable non-household gas users.\footnote{See the regulator's \href{https://www.urso.gov.sk/data/files/625_odhad-vyvoja-regulovanych-cien-energii-2024-28072023.pdf}{2023 price comparison, p.~5}, \href{https://static.slov-lex.sk/static/SK/ZZ/2022/465/vyhlasene_znenie.html}{Decree 465/2022, sections 2--5}, and \href{https://static.slov-lex.sk/static/SK/ZZ/2023/19/20231021.print.html}{Decree 19/2023, section 1}.}
+\subsection{Data, calibration and priors}
+\label{app:data_inputs}
+
+\paragraph{Sources for Table~\ref{tab:observables}.}
+{\raggedright \href{https://ec.europa.eu/eurostat/databrowser/view/namq_10_gdp/default/table}{National Accounts} covers quarterly GDP and expenditure. \href{https://ec.europa.eu/eurostat/databrowser/view/namq_10_pe/default/table}{Labor} covers employment, employees and population. \href{https://ec.europa.eu/eurostat/databrowser/view/namq_10_a10_e/default/table}{Hours} combines hours worked with the number of persons employed. Fiscal uses \href{https://ec.europa.eu/eurostat/databrowser/view/gov_10q_ggnfa/default/table}{quarterly general-government investment and cash social benefits}, with \href{https://ec.europa.eu/eurostat/databrowser/view/gov_10a_main/default/table}{annual data} for backcasting. Foreign combines \href{https://ec.europa.eu/eurostat/databrowser/view/naidq_10_gdp/default/table}{partner GDP and deflators}, \href{https://ec.europa.eu/eurostat/databrowser/view/ert_bil_eur_q/default/table}{bilateral exchange rates} and trade weights. Rates uses \href{https://ec.europa.eu/eurostat/databrowser/view/irt_st_q/default/table}{Eurostat short-term interest rates}, supplemented where needed by OECD three-month rates and BIS policy rates. HICP uses the \href{https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table}{monthly Eurostat energy price index}. Trade uses the \href{https://ec.europa.eu/eurostat/databrowser/view/ext_st_eu27_2020sitc/default/table}{EU-27 extra-EU import unit-value index} for mineral fuels (SITC 3). Log changes are quarter on quarter. Trend population is the fitted log-linear population path.\par}
+
+\input{../tables_charts/generated/tables/observables.tex}
+
+\paragraph{Reading the calibration.}
+Table~\ref{tab:fixed_inputs} reports quarterly calibrations. The roots of the world energy price process imply lag coefficients $\rho_1+\rho_2$ and $-\rho_1\rho_2$. The world energy price innovation has standard deviation $\sigma_w$. The pandemic window covers 2020Q1--2021Q4. Foreign VAR subscripts identify the response variable first and the lagged predictor second. The table reports the fiscal response to the lagged debt gap as $10^{6}\phi_B$. Dashes indicate that a fixed input does not apply.
+
+\input{../tables_charts/generated/tables/fixed_inputs.tex}
+
+\paragraph{Prior specification.}
+Table~\ref{tab:effective_priors} groups the priors by economic role. Economies share a row when the prior family, mean, standard deviation and support coincide. The border energy share ($\alpha^{EN}$), consumption habit ($h$) and home bias ($s_H$) have country-specific priors. The wage adjustment cost ($\gamma_W$) and real wage persistence ($\theta_W$) share the same respective priors across economies. In the final panel, each row describes the prior on an innovation standard deviation; the SD column gives the dispersion of that prior.
+
+\input{../tables_charts/generated/tables/effective_priors.tex}
+
+\clearpage
+\section{Prior--Posterior Comparisons and Policy Sensitivity}
+\label{app:diagnostics}
+\setcounter{table}{0}
+Table~\ref{tab:prior_posterior} reports the effective prior mean and standard deviation alongside the posterior mode and its local curvature-based standard error for each estimated parameter and economy. The estimation uses posterior optimization. Local standard errors describe curvature at the mode and do not provide simulation-based credible intervals. Parameters fixed under the Slovak currency-union specification are omitted for that economy.
+
+\input{../tables_charts/generated/tables/prior_posterior.tex}
+
+\paragraph{Sensitivity of the Polish reference regime.}
+The columns of Table~\ref{tab:policy_sensitivity} give the retail tariff adjustment cost $\gamma_{PEN}$ at the Polish mode minus two local standard errors, at the mode, and at the mode plus two local standard errors (local SE $0.4037$). We solve the Polish model separately at each value, holding all other parameters and the world energy price innovation fixed. Only regime B uses the Polish estimate. Regimes A, C and D impose their own tariff rules, so their responses are those in Table~\ref{tab:policy_counterfactual}.
+
+\input{../tables_charts/generated/tables/policy_sensitivity.tex}
+
+\paragraph{Intermediate tariff adjustment costs and energy substitution.}
+The numerical column headings in Table~\ref{tab:policy_tariff_grid} give values of $\gamma_{PEN}$ between the Polish reference scenario and strong smoothing. Table~\ref{tab:policy_elasticity} halves and doubles the baseline substitution elasticity in both the production and household energy blocks. We solve the model again at each value, holding the remaining parameter values and policy rules fixed.
+
+\input{../tables_charts/generated/tables/policy_tariff_grid.tex}
+\input{../tables_charts/generated/tables/policy_elasticity.tex}
+
+\clearpage
+\section{Historical Decomposition of Inflation and Real GDP Growth}
+\label{app:full_decomposition}
+
+Figures~\ref{fig:full_inflation} and~\ref{fig:full_gdp} put the energy contributions in Table~\ref{tab:cee_energy_contributions} alongside the other sources of fluctuations. Each bar sums four quarterly log changes, expressed in percentage points. The black line is the smoothed Q4-on-Q4 rate relative to its model steady-state rate. Components above and below zero can offset one another.
+
+The same five shock groups apply to every economy. Energy combines the world energy price and domestic retail energy wedge innovations. Foreign and trade includes foreign activity, prices and interest rates, trade shocks and the external risk premium. Private demand and pandemic includes consumption, the capital risk premium, forced saving and labor hoarding. Fiscal and monetary policy combines public spending, transfers and domestic monetary innovations where applicable. Domestic supply and prices includes output, labor, wage and price shocks and the consumption-price wedge. The sixth component reports the contribution carried forward from the initial state.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{../tables_charts/generated/charts/appendix_B_inflation.pdf}
+\caption{Contributions to annual consumption deflator inflation, 2020--2025}
+\label{fig:full_inflation}
+\end{figure}
+
+In 2022 the energy shocks added $1.82$ percentage points to Czech inflation and $0.61$ points to Polish inflation. In both countries the contribution of domestic supply and price shocks was larger.
+
+\clearpage
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{../tables_charts/generated/charts/appendix_B_gdp.pdf}
+\caption{Contributions to annual real GDP growth, 2020--2025}
+\label{fig:full_gdp}
+\end{figure}
+
+In Slovakia in 2022, energy shocks reduced growth by $1.71$ percentage points. The private demand and pandemic group partly offset negative contributions from domestic supply and prices and from foreign and trade shocks. In Romania energy contributed $-0.24$ points while the smoothed growth deviation was $+3.68$ points.
+
+\paragraph{Sensitivity to the initial state.}
+We repeated the Romanian smoothing and historical decomposition with the data starting in 2007Q2 instead of 2003Q2, moving the first post-presample quarter from 2005Q1 to 2009Q1. The check holds the posterior modes fixed and retains the seven-quarter presample and the dates of the pandemic shocks.
+
+In 2022 the later start changes the initial-state contribution to Romanian inflation from $-4.66$ to $-4.47$ percentage points. The contribution remains economically material and grows in absolute terms in 2024--2025 under the later start. The 2022 energy contribution changes from $+0.76$ to $+0.78$ points for inflation and remains $-0.24$ points for real GDP growth at two-decimal precision.
+
+\end{document}

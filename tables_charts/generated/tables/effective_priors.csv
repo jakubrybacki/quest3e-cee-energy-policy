@@ -1,0 +1,80 @@
+Parameter,Economies,Family,Mean,SD,Lower,Upper
+A2E,"EU-27, PL, CZ, HU, SK",Beta,0.05,0.024,0,0.1
+ALPHAEN,EU-27,Beta,0.25,0.04,0.05,0.497
+ALPHAEN,PL,Beta,0.1269,0.04,0.05,0.278
+ALPHAEN,CZ,Beta,0.2,0.04,0.05,0.373
+ALPHAEN,HU,Beta,0.2909,0.04,0.05,0.5
+ALPHAEN,SK,Beta,0.2349,0.04,0.05,0.416
+ALPHAEN,RO,Beta,0.1058,0.04,0.05,0.306
+G1E,All,Beta,0,0.6,-1.5,1.5
+GAMI2E,All,Gamma,15,10,0,inf
+GAMIE,All,Gamma,30,20,0,inf
+GAMLE,All,Gamma,30,20,0,inf
+GAMPE,All,Gamma,30,20,0,inf
+GAMPEN,All,Gamma,4,3,0,inf
+GAMPME,All,Gamma,30,20,0,inf
+GAMPXE,All,Gamma,30,20,0,inf
+GAMWE,All,Gamma,2,1.5,0,inf
+GSLAG,All,Beta,0,0.4,-1,1
+GVECM,All,Beta,-0.5,0.2,-1,0
+HABE,"EU-27, PL, CZ",Beta,0.7,0.07,0,1
+HABE,"HU, SK, RO",Beta,0.45,0.1,0.05,0.85
+HABLE,All,Beta,0.7,0.1,0,1
+IG1E,All,Beta,0,0.6,-1.5,1.5
+IGSLAG,All,Beta,0.5,0.2,0,1
+IGVECM,All,Beta,-0.5,0.2,-1,0
+ILAGE,"EU-27, PL, CZ, HU, RO",Beta,0.85,0.075,0,1
+KAPPAE,All,Gamma,1.25,0.5,0,inf
+RHOCE,All,Beta,0.85,0.075,0,1
+RHOETA,All,Beta,0.5,0.2,0,1
+RHOETAEN,All,Beta,0.85,0.075,0,1
+RHOETAM,All,Beta,0.85,0.075,0,1
+RHOETAX,All,Beta,0.85,0.075,0,1
+RHOGE,All,Beta,0.5,0.2,0,1
+RHOIG,All,Beta,0.85,0.075,0,1
+RHOL0,All,Beta,0.95,0.02,0,1
+RHOLE,All,Beta,0.85,0.075,0,1
+RHOPC,All,Beta,0.85,0.075,0,1
+RHOPCPM,All,Beta,0.5,0.2,0,1
+RHOPWPX,"EU-27, PL, CZ, HU, RO",Beta,0.5,0.2,0,1
+RHORPE,All,Beta,0.85,0.075,0,1
+RHORPK,All,Beta,0.85,0.075,0,1
+RHOTR,All,Beta,0.85,0.075,0,1
+RHOUCAP0,All,Beta,0.95,0.02,0,1
+RPREME,All,Beta,0.02,0.008,0,0.04
+RPREMK,All,Beta,0.02,0.008,0,0.04
+SE,"EU-27, PL, RO",Beta,0.8,0.08,0.6,1
+SE,CZ,Beta,0.5,0.1,0.25,0.95
+SE,HU,Beta,0.48,0.1,0.23,0.95
+SE,SK,Beta,0.42,0.1,0.17,0.95
+SFPE,All,Beta,0.5,0.2,0,1
+SFPME,All,Beta,0.5,0.2,0,1
+SFPXE,All,Beta,0.5,0.2,0,1
+SFWE,All,Beta,0.5,0.2,0,1
+SIGC,All,Gamma,2,1,0,inf
+SIGEXE,"EU-27, PL, CZ, HU, RO",Gamma,1.25,0.5,0,inf
+SIGIME,All,Gamma,1.25,0.5,0,inf
+SLC,All,Beta,0.5,0.1,0,1
+TINFE,"EU-27, PL, CZ, HU, RO",Beta,2,0.4,1,3
+TR1E,All,Beta,0,0.6,-1.5,1.5
+TYE1,"EU-27, PL, CZ, HU, RO",Beta,0.3,0.2,0,1.5
+TYE2,"EU-27, PL, CZ, HU, RO",Beta,0.3,0.2,0,1.5
+WRLAG,All,Beta,0.5,0.1,0,1
+stderr E_EPS_C,All,Gamma,0.05,0.03,0,inf
+stderr E_EPS_ETA,All,Gamma,0.1,0.06,0,inf
+stderr E_EPS_ETAEN,All,Gamma,0.02,0.015,0,inf
+stderr E_EPS_ETAM,All,Gamma,0.02,0.015,0,inf
+stderr E_EPS_ETAX,All,Gamma,0.1,0.06,0,inf
+stderr E_EPS_EX,All,Gamma,0.005,0.03,0,inf
+stderr E_EPS_G,All,Gamma,0.05,0.03,0,inf
+stderr E_EPS_IG,All,Gamma,0.05,0.03,0,inf
+stderr E_EPS_L,All,Gamma,0.05,0.03,0,inf
+stderr E_EPS_LOL,All,Gamma,0.005,0.003,0,inf
+stderr E_EPS_M,"EU-27, PL, CZ, HU, RO",Gamma,0.0025,0.0015,0,inf
+stderr E_EPS_PC,All,Gamma,0.0025,0.0015,0,inf
+stderr E_EPS_PPI,All,Gamma,0.0025,0.0015,0,inf
+stderr E_EPS_RPREME,All,Gamma,0.005,0.003,0,inf
+stderr E_EPS_RPREMK,All,Gamma,0.005,0.003,0,inf
+stderr E_EPS_TR,All,Gamma,0.05,0.03,0,inf
+stderr E_EPS_W,"EU-27, PL, CZ, HU, RO",Gamma,0.05,0.03,0,inf
+stderr E_EPS_Y,All,Gamma,0.05,0.03,0,inf

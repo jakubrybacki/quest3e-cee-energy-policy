@@ -1,0 +1,94 @@
+{\small\setlength{\tabcolsep}{3pt}\begin{longtable}{@{}l>{\raggedright\arraybackslash}p{3.9cm}>{\raggedright\arraybackslash}p{2cm}lrrrr@{}}
+\caption{Prior distributions by parameter and economy}\label{tab:effective_priors}\\\toprule
+Symbol & Interpretation & Economies & Family & Mean & SD & Lower & Upper \\\midrule
+\endfirsthead
+\toprule
+Symbol & Interpretation & Economies & Family & Mean & SD & Lower & Upper \\\midrule
+\endhead
+\bottomrule\endfoot
+\addlinespace\multicolumn{8}{l}{\textit{Energy and consumer prices}} \\*
+$\alpha^{EN}$ & Border commodity cost share & EU-27 & Beta & 0.2500 & 0.0400 & 0.0500 & 0.4970 \\
+$\alpha^{EN}$ & Border commodity cost share & PL & Beta & 0.1269 & 0.0400 & 0.0500 & 0.2780 \\
+$\alpha^{EN}$ & Border commodity cost share & CZ & Beta & 0.2000 & 0.0400 & 0.0500 & 0.3730 \\
+$\alpha^{EN}$ & Border commodity cost share & HU & Beta & 0.2909 & 0.0400 & 0.0500 & 0.5000 \\
+$\alpha^{EN}$ & Border commodity cost share & SK & Beta & 0.2349 & 0.0400 & 0.0500 & 0.4160 \\
+$\alpha^{EN}$ & Border commodity cost share & RO & Beta & 0.1058 & 0.0400 & 0.0500 & 0.3060 \\
+$\gamma_{PEN}$ & Retail energy price adjustment cost & All & Gamma & 4.0000 & 3.0000 & 0.0000 & $\infty$ \\
+$\rho_{\eta,EN}$ & Retail energy wedge persistence & All & Beta & 0.8500 & 0.0750 & 0.0000 & 1.0000 \\
+$\rho_{PC}$ & Consumer-price wedge persistence & All & Beta & 0.8500 & 0.0750 & 0.0000 & 1.0000 \\
+\addlinespace\multicolumn{8}{l}{\textit{Households, production and nominal rigidities}} \\*
+$s_{LC}$ & Liquidity-constrained household share & All & Beta & 0.5000 & 0.1000 & 0.0000 & 1.0000 \\
+$h$ & Consumption habit & EU-27, PL, CZ & Beta & 0.7000 & 0.0700 & 0.0000 & 1.0000 \\
+$h$ & Consumption habit & HU, SK, RO & Beta & 0.4500 & 0.1000 & 0.0500 & 0.8500 \\
+$h_L$ & Leisure habit & All & Beta & 0.7000 & 0.1000 & 0.0000 & 1.0000 \\
+$\sigma_C$ & Inverse intertemporal elasticity & All & Gamma & 2.0000 & 1.0000 & 0.0000 & $\infty$ \\
+$\kappa$ & Labor supply curvature & All & Gamma & 1.2500 & 0.5000 & 0.0000 & $\infty$ \\
+$\gamma_{u,2}$ & Quadratic utilization cost & EU-27, PL, CZ, HU, SK & Beta & 0.0500 & 0.0240 & 0.0000 & 0.1000 \\
+$\gamma_I$ & Adjustment cost of investment relative to capital & All & Gamma & 30.0000 & 20.0000 & 0.0000 & $\infty$ \\
+$\gamma_{\Delta I}$ & Investment growth adjustment cost & All & Gamma & 15.0000 & 10.0000 & 0.0000 & $\infty$ \\
+$\gamma_L$ & Labor adjustment cost & All & Gamma & 30.0000 & 20.0000 & 0.0000 & $\infty$ \\
+$\gamma_P$ & Domestic price adjustment cost & All & Gamma & 30.0000 & 20.0000 & 0.0000 & $\infty$ \\
+$\gamma_W$ & Wage adjustment cost & All & Gamma & 2.0000 & 1.5000 & 0.0000 & $\infty$ \\
+$s_f^P$ & Forward-looking price share & All & Beta & 0.5000 & 0.2000 & 0.0000 & 1.0000 \\
+$s_f^W$ & Forward-looking wage share & All & Beta & 0.5000 & 0.2000 & 0.0000 & 1.0000 \\
+$\theta_W$ & Real wage persistence & All & Beta & 0.5000 & 0.1000 & 0.0000 & 1.0000 \\
+\addlinespace\multicolumn{8}{l}{\textit{Trade and risk premia}} \\*
+$s_H$ & Home bias in non-energy absorption & EU-27, PL, RO & Beta & 0.8000 & 0.0800 & 0.6000 & 1.0000 \\
+$s_H$ & Home bias in non-energy absorption & CZ & Beta & 0.5000 & 0.1000 & 0.2500 & 0.9500 \\
+$s_H$ & Home bias in non-energy absorption & HU & Beta & 0.4800 & 0.1000 & 0.2300 & 0.9500 \\
+$s_H$ & Home bias in non-energy absorption & SK & Beta & 0.4200 & 0.1000 & 0.1700 & 0.9500 \\
+$\sigma_X$ & Export price elasticity & EU-27, PL, CZ, HU, RO & Gamma & 1.2500 & 0.5000 & 0.0000 & $\infty$ \\
+$\sigma_M$ & Import price elasticity & All & Gamma & 1.2500 & 0.5000 & 0.0000 & $\infty$ \\
+$\gamma_{PM}$ & Import price adjustment cost & All & Gamma & 30.0000 & 20.0000 & 0.0000 & $\infty$ \\
+$\gamma_{PX}$ & Export price adjustment cost & All & Gamma & 30.0000 & 20.0000 & 0.0000 & $\infty$ \\
+$s_f^{PM}$ & Forward-looking import price share & All & Beta & 0.5000 & 0.2000 & 0.0000 & 1.0000 \\
+$s_f^{PX}$ & Forward-looking export price share & All & Beta & 0.5000 & 0.2000 & 0.0000 & 1.0000 \\
+$\rho_{PC,PM}$ & Import demand lag & All & Beta & 0.5000 & 0.2000 & 0.0000 & 1.0000 \\
+$\rho_{PW,PX}$ & Export demand lag & EU-27, PL, CZ, HU, RO & Beta & 0.5000 & 0.2000 & 0.0000 & 1.0000 \\
+$\phi_{NFA}$ & External premium response to net foreign assets & All & Beta & 0.0200 & 0.0080 & 0.0000 & 0.0400 \\
+$rp_K$ & Equity risk premium & All & Beta & 0.0200 & 0.0080 & 0.0000 & 0.0400 \\
+\addlinespace\multicolumn{8}{l}{\textit{Fiscal and monetary policy rules}} \\*
+$\tau_{\Delta Y}^{G}$ & Public consumption response to output gap change & All & Beta & 0.0000 & 0.6000 & -1.5000 & 1.5000 \\
+$\tau_{lag}^{G}$ & Public consumption smoothing & All & Beta & 0.0000 & 0.4000 & -1.0000 & 1.0000 \\
+$\tau_{adj}^{G}$ & Public consumption error correction & All & Beta & -0.5000 & 0.2000 & -1.0000 & 0.0000 \\
+$\tau_{\Delta Y}^{IG}$ & Public investment response to output gap change & All & Beta & 0.0000 & 0.6000 & -1.5000 & 1.5000 \\
+$\tau_{lag}^{IG}$ & Public investment smoothing & All & Beta & 0.5000 & 0.2000 & 0.0000 & 1.0000 \\
+$\tau_{adj}^{IG}$ & Public investment error correction & All & Beta & -0.5000 & 0.2000 & -1.0000 & 0.0000 \\
+$\tau_{L}^{TR}$ & Transfer response to employment gap & All & Beta & 0.0000 & 0.6000 & -1.5000 & 1.5000 \\
+$\rho_i$ & Interest-rate smoothing & EU-27, PL, CZ, HU, RO & Beta & 0.8500 & 0.0750 & 0.0000 & 1.0000 \\
+$\tau_\pi$ & Policy rate response to inflation & EU-27, PL, CZ, HU, RO & Beta & 2.0000 & 0.4000 & 1.0000 & 3.0000 \\
+$\tau_Y$ & Policy rate response to output gap & EU-27, PL, CZ, HU, RO & Beta & 0.3000 & 0.2000 & 0.0000 & 1.5000 \\
+$\tau_{\Delta Y}$ & Policy rate response to output gap change & EU-27, PL, CZ, HU, RO & Beta & 0.3000 & 0.2000 & 0.0000 & 1.5000 \\
+\addlinespace\multicolumn{8}{l}{\textit{Shock persistence and trend smoothing}} \\*
+$\rho_C$ & Consumption preferences & All & Beta & 0.8500 & 0.0750 & 0.0000 & 1.0000 \\
+$\rho_\eta$ & Domestic price markup & All & Beta & 0.5000 & 0.2000 & 0.0000 & 1.0000 \\
+$\rho_{\eta,M}$ & Import price markup & All & Beta & 0.8500 & 0.0750 & 0.0000 & 1.0000 \\
+$\rho_{\eta,X}$ & Export price markup & All & Beta & 0.8500 & 0.0750 & 0.0000 & 1.0000 \\
+$\rho_G$ & Government consumption & All & Beta & 0.5000 & 0.2000 & 0.0000 & 1.0000 \\
+$\rho_{IG}$ & Government investment & All & Beta & 0.8500 & 0.0750 & 0.0000 & 1.0000 \\
+$\rho_{TR}$ & Transfers & All & Beta & 0.8500 & 0.0750 & 0.0000 & 1.0000 \\
+$\rho_L$ & Labor supply & All & Beta & 0.8500 & 0.0750 & 0.0000 & 1.0000 \\
+$\rho_{rp,E}$ & Exchange-rate risk premium & All & Beta & 0.8500 & 0.0750 & 0.0000 & 1.0000 \\
+$\rho_{rp,K}$ & Investment risk premium & All & Beta & 0.8500 & 0.0750 & 0.0000 & 1.0000 \\
+$\rho_{\bar L}$ & Trend employment smoothing & All & Beta & 0.9500 & 0.0200 & 0.0000 & 1.0000 \\
+$\rho_{\bar u}$ & Trend utilization smoothing & All & Beta & 0.9500 & 0.0200 & 0.0000 & 1.0000 \\
+\addlinespace\multicolumn{8}{l}{\textit{Innovation standard deviations}} \\*
+$\sigma_{\eta,EN}$ & Retail energy wedge & All & Gamma & 0.0200 & 0.0150 & 0.0000 & $\infty$ \\
+$\sigma_{PC}$ & Consumer-price wedge & All & Gamma & 0.0025 & 0.0015 & 0.0000 & $\infty$ \\
+$\sigma_{\varepsilon^C}$ & Consumption preferences & All & Gamma & 0.0500 & 0.0300 & 0.0000 & $\infty$ \\
+$\sigma_\eta$ & Domestic price markup & All & Gamma & 0.1000 & 0.0600 & 0.0000 & $\infty$ \\
+$\sigma_{\eta,M}$ & Import price markup & All & Gamma & 0.0200 & 0.0150 & 0.0000 & $\infty$ \\
+$\sigma_{\eta,X}$ & Export price markup & All & Gamma & 0.1000 & 0.0600 & 0.0000 & $\infty$ \\
+$\sigma_{\varepsilon^X}$ & Trade & All & Gamma & 0.0050 & 0.0300 & 0.0000 & $\infty$ \\
+$\sigma_G$ & Government consumption & All & Gamma & 0.0500 & 0.0300 & 0.0000 & $\infty$ \\
+$\sigma_{IG}$ & Government investment & All & Gamma & 0.0500 & 0.0300 & 0.0000 & $\infty$ \\
+$\sigma_L$ & Labor supply & All & Gamma & 0.0500 & 0.0300 & 0.0000 & $\infty$ \\
+$\sigma_{OH}$ & Overhead labor & All & Gamma & 0.0050 & 0.0030 & 0.0000 & $\infty$ \\
+$\sigma_i$ & Monetary policy & EU-27, PL, CZ, HU, RO & Gamma & 0.0025 & 0.0015 & 0.0000 & $\infty$ \\
+$\sigma_{rp,E}$ & Exchange-rate risk premium & All & Gamma & 0.0050 & 0.0030 & 0.0000 & $\infty$ \\
+$\sigma_{rp,K}$ & Investment risk premium & All & Gamma & 0.0050 & 0.0030 & 0.0000 & $\infty$ \\
+$\sigma_{TR}$ & Transfers & All & Gamma & 0.0500 & 0.0300 & 0.0000 & $\infty$ \\
+$\sigma_W$ & Labor costs & EU-27, PL, CZ, HU, RO & Gamma & 0.0500 & 0.0300 & 0.0000 & $\infty$ \\
+$\sigma_A$ & Technology & All & Gamma & 0.0500 & 0.0300 & 0.0000 & $\infty$ \\
+$\sigma_{P_I}$ & Investment-specific technology & All & Gamma & 0.0025 & 0.0015 & 0.0000 & $\infty$ \\
+\end{longtable}}

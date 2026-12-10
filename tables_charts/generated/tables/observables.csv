@@ -1,0 +1,22 @@
+Code,Series,Source,Construction
+E_LCY,Consumption share,National Accounts,Log ratio of real household and NPISH consumption to GDP; share trend removed.
+E_LER,Real exchange rate,"Foreign, National Accounts","Log effective nominal exchange rate times the foreign deflator divided by the domestic GDP deflator, linearly detrended."
+E_LGY,Government consumption,National Accounts,"Log real government consumption relative to real GDP, adjusted for the share trend."
+E_LIGSN,Public investment,"Fiscal, National Accounts",Log detrended government gross fixed capital formation at current prices divided by nominal GDP.
+E_LISN,Private investment,"Fiscal, National Accounts",Log detrended nominal private investment divided by nominal GDP. Private investment is total less government investment.
+E_LL,Employment,Labor,"Employment divided by trend population; remove the linear slope from the ratio, then take logs."
+E_GY,Real GDP growth,"National Accounts, Labor",Quarterly log change in real GDP divided by trend population.
+E_LYWR,Output relative to wages,"National Accounts, Labor",Log real GDP per trend capita relative to the GDP-deflated wage per employee. Wage-share trend adjustment where enabled.
+E_INOM,Domestic short rate,Rates,"Annual rate divided by 400, less the measurement offset. Omitted for Slovakia."
+E_PHI,GDP inflation,National Accounts,Quarterly log change in nominal GDP divided by chain-linked real GDP.
+O_LPMP,Relative import price,National Accounts,"Log import deflator relative to the GDP deflator, detrended and centered. Includes energy imports."
+O_LPXP,Relative export price,National Accounts,"Log export deflator relative to the GDP deflator, detrended and centered. Includes energy exports."
+E_TRW,Transfers,"Fiscal, National Accounts, Labor","Cash social benefits divided by the wage bill, with the log-linear trend removed from the ratio."
+E_INOMW,Foreign short rate,"Rates, Foreign",Euro-area three-month rate for the CEE-5; partner-weighted rates for the EU benchmark. Divide by 400 and adjust for the measurement constant.
+E_PHIW,Foreign inflation,Foreign,Quarterly log change in the trade-weighted partner GDP deflator.
+E_LYWY,Relative foreign output,"Foreign, National Accounts","Log trade-weighted foreign real GDP relative to domestic real GDP, linearly detrended."
+E_PHIPI,Relative investment inflation,National Accounts,Quarterly log change in the GDP deflator divided by the trend-adjusted investment deflator.
+O_PHIEN,Retail energy inflation,HICP,"Seasonally adjust the monthly energy index, average three months per quarter and take the quarterly log change."
+E_LPEMP,Border energy price,"Trade, Foreign, National Accounts","Quarterly EU fuel import unit value in domestic currency, relative to the GDP deflator. Log ratio centered on the reference period."
+E_PHIC,Consumption inflation,National Accounts,Quarterly log change in the private consumption deflator after removing its trend relative to the GDP deflator.
+E_ZLH,Hours shortfall,Hours,Negative deviation of log hours per employed person from its fitted linear trend. Observed only in 2020Q1--2021Q4.
