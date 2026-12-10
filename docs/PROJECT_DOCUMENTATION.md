@@ -26,16 +26,7 @@ Step 1 saves `EU27.xlsx` and `EU27.mat` pairs in `model/data/`, along with analo
 
 Step 3 reads `model/data/EU27.xlsx` and the results of two reference EU-27 runs. Step 5 reads the prepared country files offline. After changing the data range or preparation configuration, refresh the files with step 1. Step 5 accepts `--countries` and `--jobs`. The CEE generator sets 1000 iterations each for `csminwel` and `newrat`. In the code and outputs, EU-27 appears under the key `EU28`. After estimation, simulation, and figure generation, run `python tables_charts/run_all.py` to refresh the files in `tables_charts/generated/` used by the manuscript.
 
-## EU-27 Reference Workflow
+## Package Structure and Reference Materials
 
-Snapshots of separate specifications are stored as spreadsheets in `model/data/reference/`.
-
-The [run instructions](../model/scripts/README.md) cover data preparation, validation, mode estimation and smoothing, adaptive MCMC, decomposition robustness analysis, optional MCMC resumption, and IRF/convergence auditing. The [methodological notes](../model/ESTIMATION.md) describe the specification, and the [run index](../model/runs/README.md) lists saved results. `model/runs_archiwum/` contains intermediate runs and logs.
-
-In the [quest3 package](../model/quest3/), `spec.py` and `spec_energy.py` define specifications, `data_build.py` prepares data, `modfile.py` generates Dynare files, and `pipeline.py` orchestrates stages. `report.py` creates reports, and `diagnostics.py` computes MCMC diagnostics. `model/` also contains the [notebook](../model/QUEST3_pipeline.ipynb) and the [dependency list](../model/requirements-estimation.txt).
-
-## Reference Materials
-
-- The historical QUEST III replication is launched via `run.m` from the project root directory. Model files are located in [EA_QUEST3_rep/](../EA_QUEST3_rep/). The [original note](replikacja/read_me.txt), [IRF chart](replikacja/EA_QUEST3_irf.pdf), and [source publication](replikacja/publication12918_en.pdf) document the replication. Paths in the note refer to the project root directory.
-- The manuscript text, [bibliography](../paper/references.bib), and working literature review spreadsheet are in [paper/](../paper/). OpenAlex citation counts in the spreadsheet represent a point-in-time snapshot.
-- The [archived PDF](archiwum/DOKUMENTACJA_PROJEKTU.pdf) documents an earlier state of the project.
+- In the [quest3 package](../model/quest3/), `spec.py` and `spec_energy.py` define model specifications, `data_build.py` prepares data, `modfile.py` generates Dynare files, and `pipeline.py` orchestrates estimation stages. `report.py` creates reports, and `diagnostics.py` computes MCMC diagnostics. Python dependencies are listed in [requirements-estimation.txt](../model/requirements-estimation.txt).
+- The manuscript LaTeX source, compiled PDF, and [bibliography](../paper/references.bib) are in [paper/](../paper/).

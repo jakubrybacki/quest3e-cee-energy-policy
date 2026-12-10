@@ -37,5 +37,8 @@ outputs/*
 !outputs/CEE_estimation_summary.csv
 !outputs/CEE_posterior_modes_comparison.csv
 
-# Orphan / non-generated files in tables_charts/generated
+# Optional / regenerable intermediate artifacts
+cee_computed_calibrations.json
+Estimation_Setup/*.mod
+tables_charts/generated/charts/*.png
 tables_charts/generated/tables/habit_prior_sensitivity.csv
