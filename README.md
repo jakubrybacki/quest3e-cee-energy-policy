@@ -13,8 +13,8 @@ This repository implements **QUEST3e**, an open-economy DSGE model extending the
 - `Calibrations.xlsx` — Approved structural calibration targets and starting points for all six economies.
 - `QUEST3_CEE.mod`, `run_CEE.m`, `run_mode_reestimation.m` — Dynare/MATLAB entry points.
 - `model/` — Core `quest3` Python package, Dynare `.inc` templates, quarterly datasets (`model/data/`), reference EU-27 estimation scripts (`model/scripts/`), and IRF/diagnostic tests (`model/tests/`).
-- `tables_charts/` — Standalone scripts reproducing all 15 manuscript tables (`.tex` and `.csv`) and 6 figures (`.pdf`, `.png`, `.csv`).
-- `outputs/` — Saved posterior mode tables, historical decompositions, and counterfactual paths used by `tables_charts/`.
+- `tables_charts/` — Standalone scripts reproducing all 15 manuscript tables (`.tex` and `.csv`) and 6 figures (`.pdf`, `.png`, `.csv`), along with the currently generated outputs in `tables_charts/generated/`.
+- `outputs/` — Summary estimation tables (`CEE_estimation_summary.csv`, `CEE_posterior_modes_comparison.csv`); full country-level Dynare outputs are generated locally by steps 5–6.
 - `paper/` — Manuscript LaTeX source (`main_cee_energy_policy.tex`), compiled PDF, and bibliography (`references.bib`).
 - `docs/` — Project documentation and estimation status reports.
 
